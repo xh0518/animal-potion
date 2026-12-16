@@ -44,3 +44,7 @@
 Tools/
 Docs/
 /Assets/VRTemplateAssets/Tutorial/TutorialLayout.wlt
+
+# dev screenshots (not part of the game source)
+screenshots/
+
