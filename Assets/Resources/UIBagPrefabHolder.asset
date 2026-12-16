@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dccc5e10e920e0e4193002e2bb197695, type: 3}
+  m_Name: UIBagPrefabHolder
+  m_EditorClassIdentifier: 
+  prefab: {fileID: 7235251031734505275, guid: 69d6dae5149a95d42bec812392a1ea08, type: 3}
+  menuPrefab: {fileID: 7235251031734505275, guid: 2233c609daecdfd459235c71432c7694, type: 3}
+  settingsPrefab: {fileID: 7235251031734505275, guid: 6d06cfec000fc804c8e46ce12f12f4a5, type: 3}
+  rewardPrefab: {fileID: 7235251031734505275, guid: b85c6c8cee4b3764eaddd72e5eba9715, type: 3}
+  handbookPrefab: {fileID: 7235251031734505275, guid: 28ac5db49dc40a943b0e99acd5933aec, type: 3}
+  detailsPrefab: {fileID: 7235251031734505275, guid: 29a924a81ef398d40b1579dfa80214c5, type: 3}

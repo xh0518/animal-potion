@@ -1,0 +1,449 @@
+{
+  "schema": "potion-shop-demands/v1",
+  "note": "客人需求配置（30 条）。axis 取值：Cute/Elegant/Power/Land/Sky/Ocean（也可写中文：可爱/优雅/力量/陆地/天空/海洋）。threshold 为客人期望值；实际六维 >= threshold 即视为达成要求。",
+  "satisfiedThreshold": 1.0,
+  "normalThreshold": 0.5,
+  "defaultCooldown": 0.8,
+  "rewards": {
+    "satisfied": {
+      "seeds": 3,
+      "coins": 12,
+      "herbs": 1,
+      "bubble": "太满意了！这是谢礼～"
+    },
+    "normal": {
+      "seeds": 1,
+      "coins": 5,
+      "herbs": 0,
+      "bubble": "还不错，谢谢你。"
+    },
+    "disappointed": {
+      "seeds": 0,
+      "coins": 0,
+      "herbs": 0,
+      "bubble": "唉…这不是我想要的感觉。"
+    }
+  },
+  "demands": [
+    {
+      "id": "cute2",
+      "bubble": "希望自己可爱一点",
+      "requirements": [
+        {
+          "axis": "Cute",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "cute35",
+      "bubble": "想要个软萌的小伙伴",
+      "requirements": [
+        {
+          "axis": "Cute",
+          "threshold": 3.5,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "cute5",
+      "bubble": "越可爱越好！",
+      "requirements": [
+        {
+          "axis": "Cute",
+          "threshold": 5.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "elegant2",
+      "bubble": "文静一点就好",
+      "requirements": [
+        {
+          "axis": "Elegant",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "elegant35",
+      "bubble": "优雅一点，别太莽",
+      "requirements": [
+        {
+          "axis": "Elegant",
+          "threshold": 3.5,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "elegant5",
+      "bubble": "要非常有气质",
+      "requirements": [
+        {
+          "axis": "Elegant",
+          "threshold": 5.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "power2",
+      "bubble": "有点力气就行",
+      "requirements": [
+        {
+          "axis": "Power",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "power35",
+      "bubble": "我想要有力量感的动物",
+      "requirements": [
+        {
+          "axis": "Power",
+          "threshold": 3.5,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "power5",
+      "bubble": "越强壮越好",
+      "requirements": [
+        {
+          "axis": "Power",
+          "threshold": 5.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "land2",
+      "bubble": "脚踏实地就好",
+      "requirements": [
+        {
+          "axis": "Land",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "land35",
+      "bubble": "喜欢脚踏实地的感觉",
+      "requirements": [
+        {
+          "axis": "Land",
+          "threshold": 3.5,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "land5",
+      "bubble": "越接地气越好",
+      "requirements": [
+        {
+          "axis": "Land",
+          "threshold": 5.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "sky2",
+      "bubble": "想看点云的味道",
+      "requirements": [
+        {
+          "axis": "Sky",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "sky35",
+      "bubble": "向往能飞上天空的伙伴",
+      "requirements": [
+        {
+          "axis": "Sky",
+          "threshold": 3.5,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "sky5",
+      "bubble": "要高飞的梦想",
+      "requirements": [
+        {
+          "axis": "Sky",
+          "threshold": 5.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "ocean2",
+      "bubble": "带点海风就好",
+      "requirements": [
+        {
+          "axis": "Ocean",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "ocean35",
+      "bubble": "想来点海的味道",
+      "requirements": [
+        {
+          "axis": "Ocean",
+          "threshold": 3.5,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "ocean5",
+      "bubble": "越像海越好",
+      "requirements": [
+        {
+          "axis": "Ocean",
+          "threshold": 5.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "cute2elegant2",
+      "bubble": "又可爱又优雅，做得到吗？",
+      "requirements": [
+        {
+          "axis": "Cute",
+          "threshold": 2.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Elegant",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "cute2power2",
+      "bubble": "可爱又强壮",
+      "requirements": [
+        {
+          "axis": "Cute",
+          "threshold": 2.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Power",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "cute3sky2",
+      "bubble": "软萌又会飞",
+      "requirements": [
+        {
+          "axis": "Cute",
+          "threshold": 3.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Sky",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "elegant3land2",
+      "bubble": "优雅又踏实",
+      "requirements": [
+        {
+          "axis": "Elegant",
+          "threshold": 3.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Land",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "power3ocean2",
+      "bubble": "强壮的海里朋友",
+      "requirements": [
+        {
+          "axis": "Power",
+          "threshold": 3.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Ocean",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "sky3ocean2",
+      "bubble": "天上海里都行",
+      "requirements": [
+        {
+          "axis": "Sky",
+          "threshold": 3.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Ocean",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "land3ocean2",
+      "bubble": "脚踏大地，心怀海洋",
+      "requirements": [
+        {
+          "axis": "Land",
+          "threshold": 3.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Ocean",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "cute2elegant2power2",
+      "bubble": "可爱、优雅、有力量！",
+      "requirements": [
+        {
+          "axis": "Cute",
+          "threshold": 2.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Elegant",
+          "threshold": 2.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Power",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "cute3sky2ocean2",
+      "bubble": "又软又轻又带点咸",
+      "requirements": [
+        {
+          "axis": "Cute",
+          "threshold": 3.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Sky",
+          "threshold": 2.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Ocean",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "elegant2power2land2",
+      "bubble": "文雅又强壮，还要踏实",
+      "requirements": [
+        {
+          "axis": "Elegant",
+          "threshold": 2.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Power",
+          "threshold": 2.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Land",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "power2sky2ocean2",
+      "bubble": "力量、飞行、海洋都要",
+      "requirements": [
+        {
+          "axis": "Power",
+          "threshold": 2.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Sky",
+          "threshold": 2.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Ocean",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "cute2land2sky2ocean2",
+      "bubble": "什么都来一点",
+      "requirements": [
+        {
+          "axis": "Cute",
+          "threshold": 2.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Land",
+          "threshold": 2.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Sky",
+          "threshold": 2.0,
+          "weight": 1.0
+        },
+        {
+          "axis": "Ocean",
+          "threshold": 2.0,
+          "weight": 1.0
+        }
+      ]
+    }
+  ]
+}

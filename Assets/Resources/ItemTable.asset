@@ -1,0 +1,996 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f423d7ae08dda3459ca3443900afe79, type: 3}
+  m_Name: ItemTable
+  m_EditorClassIdentifier: 
+  items:
+  - id: H01
+    kind: 0
+    nameZh: "\u7ED2\u7403\u8349"
+    category: 0
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 1
+    initial:
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    ground:
+      values:
+      - 2
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+    models:
+      sprout: {fileID: 5102714565795387270, guid: 56d2e6b1fbeb49e4292b976d8a01b082, type: 3}
+      mature: {fileID: 3554779070525140299, guid: e6d298fa29335a84ebe9bcdc38045ff0, type: 3}
+      grind: {fileID: 575054669272257310, guid: eb0410b9dd4b529459004bf58aff3c95, type: 3}
+      ball: {fileID: 3030350057616129158, guid: d230db1ceca68ac4db82ee57ed94a61c, type: 3}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H02
+    kind: 0
+    nameZh: "\u9732\u73E0\u8584\u8377"
+    category: 0
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 1
+    initial:
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    ground:
+      values:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 2
+    models:
+      sprout: {fileID: 3459260231675648009, guid: 65db425bd012c1d478247734668ba5e0, type: 3}
+      mature: {fileID: 3479170318560239816, guid: 58bd2f3fbc8da6f4791ea11b276586cb, type: 3}
+      grind: {fileID: 2163180972440578101, guid: 795857317693a5d4da329ddb2a07ae26, type: 3}
+      ball: {fileID: 1818837099980775508, guid: d6ee39d9a6ec1f143a8d367d04af93e7, type: 3}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H03
+    kind: 0
+    nameZh: "\u77F3\u76AE\u82D4"
+    category: 0
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 1
+    initial:
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    ground:
+      values:
+      - 1
+      - 1
+      - 1
+      - 2
+      - 1
+      - 1
+    models:
+      sprout: {fileID: 3950108034034596289, guid: aac024387d1f7bf4fa8d11e0849609ed, type: 3}
+      mature: {fileID: 3959738852241756299, guid: 5df74977815616d4f8216696ff038b28, type: 3}
+      grind: {fileID: 5365366686065227378, guid: 1a45525af6cb65e43a4c8d8ab1e55611, type: 3}
+      ball: {fileID: 6743626174138401457, guid: 93b664c87899ab94aad831ea024bc436, type: 3}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H04
+    kind: 0
+    nameZh: "\u5FAE\u98CE\u94C3\u5170"
+    category: 0
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 1
+    initial:
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    ground:
+      values:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 2
+      - 1
+    models:
+      sprout: {fileID: 3086108263423619357, guid: c6cdd355870b333498790f9e718e937a, type: 3}
+      mature: {fileID: 6694684756917657800, guid: 0cc2a95324225b740af56cfcc758a9ad, type: 3}
+      grind: {fileID: 7603565470088718176, guid: f21f90c039e52a44687413065e115074, type: 3}
+      ball: {fileID: 2257373873060671906, guid: 7e3a29062baa3a14492c00d706c50bd9, type: 3}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H05
+    kind: 0
+    nameZh: "\u6696\u6839\u85AF"
+    category: 0
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 1
+    initial:
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    ground:
+      values:
+      - 1
+      - 1
+      - 2
+      - 2
+      - 1
+      - 1
+    models:
+      sprout: {fileID: 5130419431613285835, guid: 8ffecf154f4641548a719b25e557bd17, type: 3}
+      mature: {fileID: 8242434504340586677, guid: cdf16c72be1075c45a55723130ef4b21, type: 3}
+      grind: {fileID: 4315968127764607241, guid: 4b1a7750a38c7c34b965ca69ec26bd3a, type: 3}
+      ball: {fileID: 5851262592052493707, guid: 4bdf6c9cf745c5240a7b6ade214e66b2, type: 3}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H06
+    kind: 0
+    nameZh: "\u8424\u706B\u83C7"
+    category: 0
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 1
+    initial:
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    ground:
+      values:
+      - 2
+      - 1
+      - 1
+      - 1
+      - 2
+      - 1
+    models:
+      sprout: {fileID: 162299832356284446, guid: 02242115d6e101141affd12a3d7f9471, type: 3}
+      mature: {fileID: 2435281369028843292, guid: a8559053040afb6448abc0723f4525dc, type: 3}
+      grind: {fileID: 175605361626660338, guid: abcef232a9a1a1941ab9bff0a09c50ea, type: 3}
+      ball: {fileID: 3319927809408174658, guid: 0524a59fffb87c04e90390d4e308b284, type: 3}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H07
+    kind: 0
+    nameZh: "\u96FE\u9690\u85E4"
+    category: 0
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 1
+    initial:
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    ground:
+      values:
+      - 1
+      - 2
+      - 1
+      - 1
+      - 1
+      - 2
+    models:
+      sprout: {fileID: 5309170687604631700, guid: 9b78c60db0a12934480d7a6c6dbb375b, type: 3}
+      mature: {fileID: 6025344444161841880, guid: 743135e0c4cc0c4498e76e8d17cdfc69, type: 3}
+      grind: {fileID: 7879267019896506494, guid: c376208cfed0161469192b42576c84fb, type: 3}
+      ball: {fileID: 3967597902836271396, guid: a3458f08c5e5d6745b01a381a7c9bea1, type: 3}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H08
+    kind: 0
+    nameZh: "\u94C1\u987B\u8349"
+    category: 0
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 1
+    initial:
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    ground:
+      values:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+    models:
+      sprout: {fileID: 1209431586369202208, guid: 533ad4e79cde9e04195b1d83b0eff1ea, type: 3}
+      mature: {fileID: 3532612026293015570, guid: c7b353af51009c04fa4f06cfbaa933d4, type: 3}
+      grind: {fileID: 7119469999605277625, guid: b05a5226d201bdd4f9c5026156e4fb0c, type: 3}
+      ball: {fileID: 6770468931559246629, guid: ad372475222e528418db07acc1d05cc9, type: 3}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H09
+    kind: 0
+    nameZh: "\u6708\u7EB1\u82B1"
+    category: 0
+    tier: "\u4F18\u79C0"
+    tierRank: 1
+    quality: 2
+    initial:
+      values:
+      - 0
+      - 1
+      - 0
+      - 0
+      - 1
+      - 0
+    ground:
+      values:
+      - 2
+      - 3
+      - 1
+      - 1
+      - 3
+      - 2
+    models:
+      sprout: {fileID: 7622451344936502371, guid: 3d360f43e8b0efa409c5452d925cfca2, type: 3}
+      mature: {fileID: 9130898282516129110, guid: b2653f8732b3a2248a55b4b5f11121e6, type: 3}
+      grind: {fileID: 7944052467511085692, guid: afab681481fd0c84cbcae5a69145f79e, type: 3}
+      ball: {fileID: 4639145464584044386, guid: e985750e4096dce40a52401c701e2576, type: 3}
+    growSeconds: 24
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H10
+    kind: 0
+    nameZh: "\u6F6E\u6C50\u6D77\u85FB"
+    category: 0
+    tier: "\u4F18\u79C0"
+    tierRank: 1
+    quality: 2
+    initial:
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 1
+    ground:
+      values:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 2
+      - 3
+    models:
+      sprout: {fileID: 3182116516338933096, guid: d3480a2b884e9684a95549da5d9d3b52, type: 3}
+      mature: {fileID: 8060133944445749651, guid: e7ea224a3caff414389f112902a909aa, type: 3}
+      grind: {fileID: 8872180932272619100, guid: 351ddfab234085a4ba11e30938269740, type: 3}
+      ball: {fileID: 341333082623867845, guid: 8264e79039fe8bf42b6d71f352d8ca69, type: 3}
+    growSeconds: 24
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H11
+    kind: 0
+    nameZh: "\u5CA9\u5FC3\u4ED9\u4EBA\u638C"
+    category: 0
+    tier: "\u4F18\u79C0"
+    tierRank: 1
+    quality: 2
+    initial:
+      values:
+      - 0
+      - 0
+      - 1
+      - 1
+      - 0
+      - 0
+    ground:
+      values:
+      - 1
+      - 1
+      - 3
+      - 3
+      - 1
+      - 1
+    models:
+      sprout: {fileID: 4057612075879595494, guid: 435e7bdf9b9093944915e4e882d0c344, type: 3}
+      mature: {fileID: 8201825909242292100, guid: c5b5893b4330a334f94fd73afe942c68, type: 3}
+      grind: {fileID: 1342005209081759417, guid: e33948a1cdb8ae743a50eb13c0586f6a, type: 3}
+      ball: {fileID: 4839209335345480237, guid: aaec1ff6236b0014dbc7b09f6e014c7f, type: 3}
+    growSeconds: 24
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H12
+    kind: 0
+    nameZh: "\u4E91\u7ED2\u68C9"
+    category: 0
+    tier: "\u4F18\u79C0"
+    tierRank: 1
+    quality: 2
+    initial:
+      values:
+      - 1
+      - 0
+      - 0
+      - 0
+      - 1
+      - 0
+    ground:
+      values:
+      - 3
+      - 2
+      - 1
+      - 1
+      - 3
+      - 1
+    models:
+      sprout: {fileID: 4282850230390561775, guid: c491e9cde42b2ab4a8163962f2356952, type: 3}
+      mature: {fileID: 15106799100923922, guid: 2a64b5d4301188049805bf5d990602b3, type: 3}
+      grind: {fileID: 7243566957095297425, guid: d6cd9d130038be14e985b1ea93be48ec, type: 3}
+      ball: {fileID: 2215450748943622827, guid: 742ed61e921930a4b882b8ebfbe1d38e, type: 3}
+    growSeconds: 24
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H13
+    kind: 0
+    nameZh: "\u871C\u5149\u6D46\u679C"
+    category: 0
+    tier: "\u4F18\u79C0"
+    tierRank: 1
+    quality: 2
+    initial:
+      values:
+      - 1
+      - 0
+      - 1
+      - 0
+      - 0
+      - 0
+    ground:
+      values:
+      - 3
+      - 1
+      - 3
+      - 1
+      - 1
+      - 1
+    models:
+      sprout: {fileID: 3101610384517177249, guid: f12b92b85dfb8c14b91fcdd3801cd4b4, type: 3}
+      mature: {fileID: 3493118499549863257, guid: 2b5be51e67190cd489cbc09969c08535, type: 3}
+      grind: {fileID: 7086973060774772294, guid: d3041a964236503448eb71c6b0f358fc, type: 3}
+      ball: {fileID: 1118994828346293394, guid: 9d78bcbd9fc30ec40bdd6b7af4b5fa4e, type: 3}
+    growSeconds: 24
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H14
+    kind: 0
+    nameZh: "\u5E7D\u5F71\u5170"
+    category: 0
+    tier: "\u4F18\u79C0"
+    tierRank: 1
+    quality: 2
+    initial:
+      values:
+      - 0
+      - 1
+      - 0
+      - 0
+      - 0
+      - 1
+    ground:
+      values:
+      - 1
+      - 3
+      - 1
+      - 1
+      - 1
+      - 3
+    models:
+      sprout: {fileID: 5482436946178120884, guid: 50ac97602a4c84d48a3c64f8f09d97b7, type: 3}
+      mature: {fileID: 7720969556095732247, guid: 6e1823fd02116e94d9a643e0507f7839, type: 3}
+      grind: {fileID: 6788199493448810981, guid: 312cc3249f90bc4448497fcab51d6e44, type: 3}
+      ball: {fileID: 386849317557350455, guid: f582af074a0de8d479de367bf82cf252, type: 3}
+    growSeconds: 24
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H15
+    kind: 0
+    nameZh: "\u9F99\u8840\u68D8"
+    category: 0
+    tier: "\u7CBE\u82F1"
+    tierRank: 2
+    quality: 3
+    initial:
+      values:
+      - 0
+      - 0
+      - 1
+      - 1
+      - 0
+      - 0
+    ground:
+      values:
+      - 1
+      - 2
+      - 4
+      - 3
+      - 2
+      - 1
+    models:
+      sprout: {fileID: 4477784023540486561, guid: ab53cfae90e6d0941b3bf805d7699dc9, type: 3}
+      mature: {fileID: 3918008067370147879, guid: b30f3890697a8ec46a8a75e1e0e5b45e, type: 3}
+      grind: {fileID: 8079000773236946877, guid: 6ec4e66eef9c6f84b90844af30a00168, type: 3}
+      ball: {fileID: 8191297796091616148, guid: 457df36d414b35143844015d49e8fd3f, type: 3}
+    growSeconds: 40
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H16
+    kind: 0
+    nameZh: "\u661F\u5C18\u84B2\u516C\u82F1"
+    category: 0
+    tier: "\u7CBE\u82F1"
+    tierRank: 2
+    quality: 3
+    initial:
+      values:
+      - 1
+      - 0
+      - 0
+      - 0
+      - 1
+      - 0
+    ground:
+      values:
+      - 4
+      - 2
+      - 1
+      - 1
+      - 4
+      - 2
+    models:
+      sprout: {fileID: 852576233204575781, guid: 31ead5e462909854d8b8020c2a48ce88, type: 3}
+      mature: {fileID: 342033927995484106, guid: 987eb42996f78274d90d0668af905dcd, type: 3}
+      grind: {fileID: 3644518507070263923, guid: c2147a2f95eac4f41aa6fe10507829b3, type: 3}
+      ball: {fileID: 3480588549131587488, guid: 20a31a45bca178e46852ab91acf81247, type: 3}
+    growSeconds: 40
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H17
+    kind: 0
+    nameZh: "\u51B0\u6676\u7761\u83B2"
+    category: 0
+    tier: "\u7CBE\u82F1"
+    tierRank: 2
+    quality: 3
+    initial:
+      values:
+      - 0
+      - 1
+      - 0
+      - 0
+      - 0
+      - 1
+    ground:
+      values:
+      - 2
+      - 4
+      - 1
+      - 2
+      - 2
+      - 4
+    models:
+      sprout: {fileID: 6238958171038093501, guid: 1e664d4acc0a9e04e92fcfc1608019c7, type: 3}
+      mature: {fileID: 3642528451120043902, guid: 7f062773626721f48bfaaf0549ae2ac5, type: 3}
+      grind: {fileID: 8853532875417471990, guid: 713b60ed46f32374daebf62bef48ec39, type: 3}
+      ball: {fileID: 8252634760474718570, guid: 6ece30adb75519f4db5871f942d03683, type: 3}
+    growSeconds: 40
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H18
+    kind: 0
+    nameZh: "\u4E16\u754C\u6811\u5E7C\u82D7"
+    category: 0
+    tier: "\u7CBE\u82F1"
+    tierRank: 2
+    quality: 3
+    initial:
+      values:
+      - 0
+      - 0
+      - 0
+      - 1
+      - 1
+      - 0
+    ground:
+      values:
+      - 2
+      - 2
+      - 3
+      - 3
+      - 3
+      - 3
+    models:
+      sprout: {fileID: 2432388253304094395, guid: 9812d97d629533541ad597f3f21cf454, type: 3}
+      mature: {fileID: 6762239684519399741, guid: 3f7d71d7c1a1700488e1f6a4304c89e7, type: 3}
+      grind: {fileID: 504526156617343358, guid: e262d2b341d2a4142915fda2d15131d1, type: 3}
+      ball: {fileID: 6137890820496118382, guid: 0052e602d9899c947ba80c02e552362c, type: 3}
+    growSeconds: 40
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H19
+    kind: 0
+    nameZh: "\u661F\u8F89\u9F99\u606F\u82B1"
+    category: 0
+    tier: "\u4F20\u8BF4"
+    tierRank: 3
+    quality: 4
+    initial:
+      values:
+      - 1
+      - 0
+      - 1
+      - 0
+      - 1
+      - 0
+    ground:
+      values:
+      - 4
+      - 3
+      - 4
+      - 2
+      - 4
+      - 2
+    models:
+      sprout: {fileID: 7241777670165745212, guid: 35288b1ffce762347a4766554954a1cf, type: 3}
+      mature: {fileID: 2937437006993693322, guid: 0faefd2b24cfada4a832256059f92ed3, type: 3}
+      grind: {fileID: 4970559175418755074, guid: 8421398b260aad04985571f0720b6bab, type: 3}
+      ball: {fileID: 9014012883113642169, guid: 0448b4b682287ed469c94fab17126d0c, type: 3}
+    growSeconds: 60
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: H20
+    kind: 0
+    nameZh: "\u6DF1\u6E0A\u6708\u73CA\u745A"
+    category: 0
+    tier: "\u4F20\u8BF4"
+    tierRank: 3
+    quality: 4
+    initial:
+      values:
+      - 0
+      - 1
+      - 0
+      - 1
+      - 0
+      - 1
+    ground:
+      values:
+      - 3
+      - 4
+      - 2
+      - 4
+      - 2
+      - 4
+    models:
+      sprout: {fileID: 16573224132855826, guid: 778b3d2ff0c00684a9443dc941cea3aa, type: 3}
+      mature: {fileID: 4608228246718212864, guid: 43269022a7ae6034e94b872ecd5c59f8, type: 3}
+      grind: {fileID: 3602712424665920875, guid: 2df6782f3c979fe44be90d8c7f61ef6a, type: 3}
+      ball: {fileID: 1810901189353256755, guid: b919921fff6275d4fbce74173fd9677f, type: 3}
+    growSeconds: 60
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    matchable: 1
+  - id: P_void
+    kind: 1
+    nameZh: "\u7A7A\u767D\u836F\u6C34"
+    category: 2
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 1
+    initial:
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    ground:
+      values:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    models:
+      sprout: {fileID: 0}
+      mature: {fileID: 0}
+      grind: {fileID: 0}
+      ball: {fileID: 0}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 6312788189427274359, guid: d3710fed1b2a36f4085df7bec65769a9, type: 3}
+    color: {r: 0.7882353, g: 0.7764706, b: 0.7490196, a: 1}
+    matchable: 1
+  - id: P_cute
+    kind: 1
+    nameZh: "\u53EF\u7231\u836F\u6C34"
+    category: 2
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 2
+    initial:
+      values:
+      - 6
+      - 1
+      - 1
+      - 2
+      - 1
+      - 1
+    ground:
+      values:
+      - 6
+      - 1
+      - 1
+      - 2
+      - 1
+      - 1
+    models:
+      sprout: {fileID: 0}
+      mature: {fileID: 0}
+      grind: {fileID: 0}
+      ball: {fileID: 0}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 6312788189427274359, guid: d3710fed1b2a36f4085df7bec65769a9, type: 3}
+    color: {r: 0.9529412, g: 0.6039216, b: 0.7607843, a: 1}
+    matchable: 1
+  - id: P_elegant
+    kind: 1
+    nameZh: "\u4F18\u96C5\u836F\u6C34"
+    category: 2
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 2
+    initial:
+      values:
+      - 1
+      - 6
+      - 1
+      - 1
+      - 2
+      - 2
+    ground:
+      values:
+      - 1
+      - 6
+      - 1
+      - 1
+      - 2
+      - 2
+    models:
+      sprout: {fileID: 0}
+      mature: {fileID: 0}
+      grind: {fileID: 0}
+      ball: {fileID: 0}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 6312788189427274359, guid: d3710fed1b2a36f4085df7bec65769a9, type: 3}
+    color: {r: 0.7058824, g: 0.54901963, b: 0.8509804, a: 1}
+    matchable: 1
+  - id: P_power
+    kind: 1
+    nameZh: "\u529B\u91CF\u836F\u6C34"
+    category: 2
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 2
+    initial:
+      values:
+      - 1
+      - 1
+      - 6
+      - 3
+      - 1
+      - 1
+    ground:
+      values:
+      - 1
+      - 1
+      - 6
+      - 3
+      - 1
+      - 1
+    models:
+      sprout: {fileID: 0}
+      mature: {fileID: 0}
+      grind: {fileID: 0}
+      ball: {fileID: 0}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 6312788189427274359, guid: d3710fed1b2a36f4085df7bec65769a9, type: 3}
+    color: {r: 0.8784314, g: 0.42352942, b: 0.30980393, a: 1}
+    matchable: 1
+  - id: P_land
+    kind: 1
+    nameZh: "\u9646\u5730\u836F\u6C34"
+    category: 2
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 2
+    initial:
+      values:
+      - 1
+      - 1
+      - 2
+      - 6
+      - 1
+      - 1
+    ground:
+      values:
+      - 1
+      - 1
+      - 2
+      - 6
+      - 1
+      - 1
+    models:
+      sprout: {fileID: 0}
+      mature: {fileID: 0}
+      grind: {fileID: 0}
+      ball: {fileID: 0}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 6312788189427274359, guid: d3710fed1b2a36f4085df7bec65769a9, type: 3}
+    color: {r: 0.49803922, g: 0.6901961, b: 0.4117647, a: 1}
+    matchable: 1
+  - id: P_sky
+    kind: 1
+    nameZh: "\u5929\u7A7A\u836F\u6C34"
+    category: 2
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 2
+    initial:
+      values:
+      - 1
+      - 2
+      - 1
+      - 1
+      - 6
+      - 2
+    ground:
+      values:
+      - 1
+      - 2
+      - 1
+      - 1
+      - 6
+      - 2
+    models:
+      sprout: {fileID: 0}
+      mature: {fileID: 0}
+      grind: {fileID: 0}
+      ball: {fileID: 0}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 6312788189427274359, guid: d3710fed1b2a36f4085df7bec65769a9, type: 3}
+    color: {r: 0.49803922, g: 0.72156864, b: 0.9019608, a: 1}
+    matchable: 1
+  - id: P_ocean
+    kind: 1
+    nameZh: "\u6D77\u6D0B\u836F\u6C34"
+    category: 2
+    tier: "\u666E\u901A"
+    tierRank: 0
+    quality: 2
+    initial:
+      values:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 2
+      - 6
+    ground:
+      values:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 2
+      - 6
+    models:
+      sprout: {fileID: 0}
+      mature: {fileID: 0}
+      grind: {fileID: 0}
+      ball: {fileID: 0}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 6312788189427274359, guid: d3710fed1b2a36f4085df7bec65769a9, type: 3}
+    color: {r: 0.30980393, g: 0.7019608, b: 0.7019608, a: 1}
+    matchable: 1
+  - id: P_all9
+    kind: 1
+    nameZh: "\u6EE1\u914D\u836F\u6C34"
+    category: 2
+    tier: "\u4F20\u8BF4"
+    tierRank: 3
+    quality: 5
+    initial:
+      values:
+      - 9
+      - 9
+      - 9
+      - 9
+      - 9
+      - 9
+    ground:
+      values:
+      - 9
+      - 9
+      - 9
+      - 9
+      - 9
+      - 9
+    models:
+      sprout: {fileID: 0}
+      mature: {fileID: 0}
+      grind: {fileID: 0}
+      ball: {fileID: 0}
+    growSeconds: 12
+    sunNeed: 1
+    waterNeed: 1
+    extraRequirements: []
+    model: {fileID: 6312788189427274359, guid: d3710fed1b2a36f4085df7bec65769a9, type: 3}
+    color: {r: 0.9490196, g: 0.7882353, b: 0.29803923, a: 1}
+    matchable: 1
+  herbTierWeights: 320000001e0000000f00000005000000

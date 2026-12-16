@@ -1,0 +1,3092 @@
+{
+  "schema": "quirky-series.animal-attributes/v1",
+  "generatedFor": "Unity 2022.3 / Tuanjie 1.11.2 · PotionLab.PotionAttributes",
+  "scale": {
+    "min": 0,
+    "max": 9,
+    "decimals": 1
+  },
+  "axisOrder": [
+    "cute",
+    "elegant",
+    "power",
+    "land",
+    "sky",
+    "ocean"
+  ],
+  "axisNamesZh": [
+    "可爱",
+    "优雅",
+    "力量",
+    "陆地",
+    "天空",
+    "海洋"
+  ],
+  "animals": [
+    {
+      "id": "ArcticFox",
+      "nameEn": "ArcticFox",
+      "nameZh": "北极狐",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Arctic Vol.1",
+      "note": "圆脸蓬尾最讨喜，极地小型掠食者",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/ArcticFox.prefab",
+      "attributes": {
+        "cute": 6.4,
+        "elegant": 4.5,
+        "power": 3.0,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.8
+      }
+    },
+    {
+      "id": "Ox",
+      "nameEn": "Ox",
+      "nameZh": "牦牛",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Arctic Vol.1",
+      "note": "高原驮兽，三角厚毛，力量型",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/Ox.prefab",
+      "attributes": {
+        "cute": 3.0,
+        "elegant": 2.2,
+        "power": 6.4,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Penguin",
+      "nameEn": "Penguin",
+      "nameZh": "企鹅",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Arctic Vol.1",
+      "note": "摇摆步态最萌，海中飞行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/Penguin.prefab",
+      "attributes": {
+        "cute": 6.8,
+        "elegant": 4.1,
+        "power": 1.5,
+        "land": 3.8,
+        "sky": 0.4,
+        "ocean": 6.0
+      }
+    },
+    {
+      "id": "PolarBear",
+      "nameEn": "PolarBear",
+      "nameZh": "北极熊",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Arctic Vol.1",
+      "note": "陆地顶级掠食者，善长距离游泳",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/PolarBear.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 3.0,
+        "power": 6.8,
+        "land": 6.0,
+        "sky": 0.0,
+        "ocean": 3.0
+      }
+    },
+    {
+      "id": "Reindeer",
+      "nameEn": "Reindeer",
+      "nameZh": "驯鹿",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Arctic Vol.1",
+      "note": "枝状鹿角舒展，雪原迁徙",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/Reindeer.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 5.2,
+        "power": 4.5,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "SeaLion",
+      "nameEn": "SeaLion",
+      "nameZh": "海狮",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Arctic Vol.1",
+      "note": "圆眼胡须憨态，水中灵活",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/SeaLion.prefab",
+      "attributes": {
+        "cute": 5.6,
+        "elegant": 4.9,
+        "power": 4.5,
+        "land": 3.0,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "SnowOwl",
+      "nameEn": "SnowOwl",
+      "nameZh": "雪鸮",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Arctic Vol.1",
+      "note": "纯白羽色姿态舒展，静默飞行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/SnowOwl.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 6.0,
+        "power": 2.6,
+        "land": 1.5,
+        "sky": 6.8,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "SnowWeasel",
+      "nameEn": "SnowWeasel",
+      "nameZh": "白鼬",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Arctic Vol.1",
+      "note": "细长小白绒，钻洞猎手",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/SnowWeasel.prefab",
+      "attributes": {
+        "cute": 6.0,
+        "elegant": 4.1,
+        "power": 2.2,
+        "land": 6.0,
+        "sky": 0.0,
+        "ocean": 0.4
+      }
+    },
+    {
+      "id": "Walrus",
+      "nameEn": "Walrus",
+      "nameZh": "海象",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Arctic Vol.1",
+      "note": "巨大獠牙与体重，纯水域活动",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/Walrus.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 1.9,
+        "power": 6.0,
+        "land": 2.2,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Buffalo",
+      "nameEn": "Buffalo",
+      "nameZh": "水牛",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Farm Vol.1",
+      "note": "低伏肩峰厚重，田间主役畜",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Buffalo.prefab",
+      "attributes": {
+        "cute": 3.4,
+        "elegant": 2.2,
+        "power": 6.4,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 1.1
+      }
+    },
+    {
+      "id": "Chick",
+      "nameEn": "Chick",
+      "nameZh": "小鸡",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Farm Vol.1",
+      "note": "绒球体型，可爱上限值",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Chick.prefab",
+      "attributes": {
+        "cute": 6.8,
+        "elegant": 2.2,
+        "power": 0.8,
+        "land": 5.2,
+        "sky": 1.1,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Cow",
+      "nameEn": "Cow",
+      "nameZh": "奶牛",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Farm Vol.1",
+      "note": "大而温顺，产奶家畜",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Cow.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 3.0,
+        "power": 4.5,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Donkey",
+      "nameEn": "Donkey",
+      "nameZh": "驴",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Farm Vol.1",
+      "note": "长耳耐力型，负重踏实",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Donkey.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 2.6,
+        "power": 4.1,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Duck",
+      "nameEn": "Duck",
+      "nameZh": "鸭",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Farm Vol.1",
+      "note": "扁嘴摇摆，水陆两栖",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Duck.prefab",
+      "attributes": {
+        "cute": 6.0,
+        "elegant": 3.8,
+        "power": 1.5,
+        "land": 3.8,
+        "sky": 1.5,
+        "ocean": 5.2
+      }
+    },
+    {
+      "id": "Hen",
+      "nameEn": "Hen",
+      "nameZh": "母鸡",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Farm Vol.1",
+      "note": "圆胖家禽，几乎不飞",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Hen.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 2.6,
+        "power": 1.5,
+        "land": 6.0,
+        "sky": 0.8,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Pig",
+      "nameEn": "Pig",
+      "nameZh": "猪",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Farm Vol.1",
+      "note": "憨圆体型，优雅维给最低值",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Pig.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 1.5,
+        "power": 3.8,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.4
+      }
+    },
+    {
+      "id": "Rooster",
+      "nameEn": "Rooster",
+      "nameZh": "公鸡",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Farm Vol.1",
+      "note": "鸡冠尾羽华丽，报晓主力",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Rooster.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 5.2,
+        "power": 2.2,
+        "land": 6.0,
+        "sky": 1.1,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Sheep",
+      "nameEn": "Sheep",
+      "nameZh": "绵羊",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Farm Vol.1",
+      "note": "云朵羊毛，群居温和",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Sheep.prefab",
+      "attributes": {
+        "cute": 6.0,
+        "elegant": 3.4,
+        "power": 2.6,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Crow",
+      "nameEn": "Crow",
+      "nameZh": "乌鸦",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Forest Vol.1",
+      "note": "通体乌黑，聪明的飞行者",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Crow.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 3.8,
+        "power": 2.2,
+        "land": 3.8,
+        "sky": 6.4,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Eagle",
+      "nameEn": "Eagle",
+      "nameZh": "鹰",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Forest Vol.1",
+      "note": "展翼开阔，空中霸主",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Eagle.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 6.8,
+        "power": 4.9,
+        "land": 1.5,
+        "sky": 6.8,
+        "ocean": 0.4
+      }
+    },
+    {
+      "id": "Fox",
+      "nameEn": "Fox",
+      "nameZh": "狐狸",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Forest Vol.1",
+      "note": "尖吻大尾，灵巧猎手",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Fox.prefab",
+      "attributes": {
+        "cute": 6.0,
+        "elegant": 5.2,
+        "power": 3.4,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Hog",
+      "nameEn": "Hog",
+      "nameZh": "野猪",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Forest Vol.1",
+      "note": "粗壮獠牙，林下破坏力强",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Hog.prefab",
+      "attributes": {
+        "cute": 3.0,
+        "elegant": 1.5,
+        "power": 5.6,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.4
+      }
+    },
+    {
+      "id": "Hornbill",
+      "nameEn": "Hornbill",
+      "nameZh": "犀鸟",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Forest Vol.1",
+      "note": "巨型弯喙轮廓独特，树冠飞行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Hornbill.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 5.6,
+        "power": 2.2,
+        "land": 3.0,
+        "sky": 6.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Owl",
+      "nameEn": "Owl",
+      "nameZh": "猫头鹰",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Forest Vol.1",
+      "note": "大眼圆头，夜行静飞",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Owl.prefab",
+      "attributes": {
+        "cute": 5.6,
+        "elegant": 5.2,
+        "power": 2.6,
+        "land": 2.2,
+        "sky": 6.4,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Raccoon",
+      "nameEn": "Raccoon",
+      "nameZh": "浣熊",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Forest Vol.1",
+      "note": "蒙面小爪，憨态取食",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Raccoon.prefab",
+      "attributes": {
+        "cute": 6.0,
+        "elegant": 3.0,
+        "power": 2.6,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.8
+      }
+    },
+    {
+      "id": "Snake",
+      "nameEn": "Snake",
+      "nameZh": "蛇",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Forest Vol.1",
+      "note": "无足流线，贴近地面",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Snake.prefab",
+      "attributes": {
+        "cute": 3.0,
+        "elegant": 5.2,
+        "power": 4.1,
+        "land": 6.0,
+        "sky": 0.0,
+        "ocean": 0.4
+      }
+    },
+    {
+      "id": "Wolf",
+      "nameEn": "Wolf",
+      "nameZh": "狼",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Forest Vol.1",
+      "note": "修长体态群猎，地面强",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Wolf.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 5.2,
+        "power": 5.2,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Cat",
+      "nameEn": "Cat",
+      "nameZh": "猫",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Pets Vol.1",
+      "note": "柔韧步态与圆脸并存",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Cat.prefab",
+      "attributes": {
+        "cute": 6.8,
+        "elegant": 6.0,
+        "power": 3.0,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Dog",
+      "nameEn": "Dog",
+      "nameZh": "狗",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Pets Vol.1",
+      "note": "陪伴型犬，亲人不失力气",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Dog.prefab",
+      "attributes": {
+        "cute": 6.4,
+        "elegant": 3.8,
+        "power": 4.1,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.4
+      }
+    },
+    {
+      "id": "Dove",
+      "nameEn": "Dove",
+      "nameZh": "鸽",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Pets Vol.1",
+      "note": "圆润胸型与安定飞行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Dove.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 6.0,
+        "power": 1.5,
+        "land": 3.8,
+        "sky": 6.4,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Goldfish",
+      "nameEn": "Goldfish",
+      "nameZh": "金鱼",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Pets Vol.1",
+      "note": "纱尾游姿，纯淡水观赏鱼",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Goldfish.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 5.2,
+        "power": 0.8,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 5.6
+      }
+    },
+    {
+      "id": "Mouse",
+      "nameEn": "Mouse",
+      "nameZh": "老鼠",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Pets Vol.1",
+      "note": "极小体型，地面窜行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Mouse.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 2.2,
+        "power": 1.1,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Parrot",
+      "nameEn": "Parrot",
+      "nameZh": "鹦鹉",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Pets Vol.1",
+      "note": "羽色艳丽，可栖可飞",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Parrot.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 5.6,
+        "power": 1.9,
+        "land": 4.5,
+        "sky": 5.6,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Pigeon",
+      "nameEn": "Pigeon",
+      "nameZh": "鸽子",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Pets Vol.1",
+      "note": "城市常见飞行者，落地步行多",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Pigeon.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 4.5,
+        "power": 1.5,
+        "land": 5.2,
+        "sky": 6.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Rabbit",
+      "nameEn": "Rabbit",
+      "nameZh": "兔子",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Pets Vol.1",
+      "note": "竖耳圆身，跳跃敏捷",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Rabbit.prefab",
+      "attributes": {
+        "cute": 6.8,
+        "elegant": 4.5,
+        "power": 1.5,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Tortoise",
+      "nameEn": "Tortoise",
+      "nameZh": "陆龟",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Pets Vol.1",
+      "note": "厚重甲壳，慢速陆行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Tortoise.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 3.0,
+        "power": 3.4,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 1.1
+      }
+    },
+    {
+      "id": "Cheetah",
+      "nameEn": "Cheetah",
+      "nameZh": "猎豹",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Safari Vol.1",
+      "note": "流线长腿，地表最快",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Cheetah.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 6.8,
+        "power": 5.6,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Elephant",
+      "nameEn": "Elephant",
+      "nameZh": "大象",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Safari Vol.1",
+      "note": "陆地最大体重，鼻耳皆大",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Elephant.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 4.9,
+        "power": 6.8,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 1.1
+      }
+    },
+    {
+      "id": "Flamingo",
+      "nameEn": "Flamingo",
+      "nameZh": "火烈鸟",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Safari Vol.1",
+      "note": "单腿长颈，粉色羽衣",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Flamingo.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 6.8,
+        "power": 1.5,
+        "land": 3.4,
+        "sky": 5.2,
+        "ocean": 1.5
+      }
+    },
+    {
+      "id": "Gazelle",
+      "nameEn": "Gazelle",
+      "nameZh": "瞪羚",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Safari Vol.1",
+      "note": "轻灵弹跳，草原敏捷",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Gazelle.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 6.4,
+        "power": 3.0,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Hippo",
+      "nameEn": "Hippo",
+      "nameZh": "河马",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Safari Vol.1",
+      "note": "巨型钝体，半水生",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Hippo.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 1.5,
+        "power": 6.8,
+        "land": 5.2,
+        "sky": 0.0,
+        "ocean": 4.1
+      }
+    },
+    {
+      "id": "Hyena",
+      "nameEn": "Hyena",
+      "nameZh": "鬣狗",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Safari Vol.1",
+      "note": "前高后低，啃骨强咬合力",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Hyena.prefab",
+      "attributes": {
+        "cute": 2.6,
+        "elegant": 2.6,
+        "power": 4.9,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Ostrich",
+      "nameEn": "Ostrich",
+      "nameZh": "鸵鸟",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Safari Vol.1",
+      "note": "最长腿的走禽，不飞只跑",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Ostrich.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 4.5,
+        "power": 4.5,
+        "land": 6.4,
+        "sky": 0.8,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Rhino",
+      "nameEn": "Rhino",
+      "nameZh": "犀牛",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Safari Vol.1",
+      "note": "厚重装甲与犄角",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Rhino.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 2.2,
+        "power": 6.8,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.4
+      }
+    },
+    {
+      "id": "Zebra",
+      "nameEn": "Zebra",
+      "nameZh": "斑马",
+      "megaPack": "Mega Pack Vol.1",
+      "biome": "Safari Vol.1",
+      "note": "条纹纹样，群居奔行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Zebra.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 5.2,
+        "power": 4.5,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Armadillo",
+      "nameEn": "Armadillo",
+      "nameZh": "犰狳",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Desert Vol.1",
+      "note": "卷甲圆球，贴地掘洞",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/Armadillo.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 2.2,
+        "power": 2.2,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Bighorn",
+      "nameEn": "Bighorn",
+      "nameZh": "大角羊",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Desert Vol.1",
+      "note": "螺旋巨角，岩壁攀爬",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/Bighorn.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 4.9,
+        "power": 4.5,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Camel",
+      "nameEn": "Camel",
+      "nameZh": "骆驼",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Desert Vol.1",
+      "note": "驼峰耐旱，长腿负重",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/Camel.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 3.8,
+        "power": 5.2,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Coyote",
+      "nameEn": "Coyote",
+      "nameZh": "郊狼",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Desert Vol.1",
+      "note": "瘦削机警，荒漠游猎",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/Coyote.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 4.1,
+        "power": 4.5,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "GilaMonster",
+      "nameEn": "GilaMonster",
+      "nameZh": "吉拉毒蜥",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Desert Vol.1",
+      "note": "粗短花纹，毒液捕食",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/GilaMonster.prefab",
+      "attributes": {
+        "cute": 3.0,
+        "elegant": 2.2,
+        "power": 3.0,
+        "land": 6.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "GoldenEagle",
+      "nameEn": "GoldenEagle",
+      "nameZh": "金雕",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Desert Vol.1",
+      "note": "高空盘旋，猛禽典型",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/GoldenEagle.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 6.8,
+        "power": 5.2,
+        "land": 1.5,
+        "sky": 6.8,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "HornedLizard",
+      "nameEn": "HornedLizard",
+      "nameZh": "角蜥",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Desert Vol.1",
+      "note": "棘刺外形，沙地潜行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/HornedLizard.prefab",
+      "attributes": {
+        "cute": 3.4,
+        "elegant": 2.2,
+        "power": 1.9,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Pronghorn",
+      "nameEn": "Pronghorn",
+      "nameZh": "叉角羚",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Desert Vol.1",
+      "note": "修长轻盈，长距离奔袭",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/Pronghorn.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 6.0,
+        "power": 3.8,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Rattlesnake",
+      "nameEn": "Rattlesnake",
+      "nameZh": "响尾蛇",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Desert Vol.1",
+      "note": "流线躯体，毒牙威胁",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/Rattlesnake.prefab",
+      "attributes": {
+        "cute": 2.6,
+        "elegant": 4.5,
+        "power": 3.8,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Emu",
+      "nameEn": "Emu",
+      "nameZh": "鸸鹋",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Island Vol.1",
+      "note": "蓬乱长颈大鸟，只跑不飞",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Emu.prefab",
+      "attributes": {
+        "cute": 3.4,
+        "elegant": 3.8,
+        "power": 4.1,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Kangaroo",
+      "nameEn": "Kangaroo",
+      "nameZh": "袋鼠",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Island Vol.1",
+      "note": "育儿袋，弹跳后腿",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Kangaroo.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 4.5,
+        "power": 4.9,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Koala",
+      "nameEn": "Koala",
+      "nameZh": "考拉",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Island Vol.1",
+      "note": "圆耳抱树，呆萌代表",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Koala.prefab",
+      "attributes": {
+        "cute": 6.8,
+        "elegant": 3.8,
+        "power": 1.9,
+        "land": 6.0,
+        "sky": 0.4,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Kookaburra",
+      "nameEn": "Kookaburra",
+      "nameZh": "笑翠鸟",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Island Vol.1",
+      "note": "大喙鸣叫，林间飞行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Kookaburra.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 4.9,
+        "power": 1.9,
+        "land": 3.0,
+        "sky": 6.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Platypus",
+      "nameEn": "Platypus",
+      "nameZh": "鸭嘴兽",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Island Vol.1",
+      "note": "鸭嘴蹼足，水陆皆能",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Platypus.prefab",
+      "attributes": {
+        "cute": 6.0,
+        "elegant": 3.0,
+        "power": 1.5,
+        "land": 4.9,
+        "sky": 0.0,
+        "ocean": 4.9
+      }
+    },
+    {
+      "id": "Possum",
+      "nameEn": "Possum",
+      "nameZh": "负鼠",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Island Vol.1",
+      "note": "尖吻细尾，夜行地面",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Possum.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 2.2,
+        "power": 1.5,
+        "land": 6.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Quokka",
+      "nameEn": "Quokka",
+      "nameZh": "短尾矮袋鼠",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Island Vol.1",
+      "note": "微笑脸，最上镜袋类",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Quokka.prefab",
+      "attributes": {
+        "cute": 6.8,
+        "elegant": 3.8,
+        "power": 1.5,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "TasmanianDevil",
+      "nameEn": "TasmanianDevil",
+      "nameZh": "袋獾",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Island Vol.1",
+      "note": "粗壮咬合力强，暴躁",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/TasmanianDevil.prefab",
+      "attributes": {
+        "cute": 3.0,
+        "elegant": 2.2,
+        "power": 4.5,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Wombat",
+      "nameEn": "Wombat",
+      "nameZh": "袋熊",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Island Vol.1",
+      "note": "方形身材，掘洞有力",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Wombat.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 2.2,
+        "power": 3.8,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Bat",
+      "nameEn": "Bat",
+      "nameZh": "蝙蝠",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Jungle Vol.1",
+      "note": "翼膜夜飞，倒挂栖息",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Bat.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 3.0,
+        "power": 1.5,
+        "land": 2.2,
+        "sky": 6.8,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Cobra",
+      "nameEn": "Cobra",
+      "nameZh": "眼镜蛇",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Jungle Vol.1",
+      "note": "立起颈褶，威慑姿态",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Cobra.prefab",
+      "attributes": {
+        "cute": 2.2,
+        "elegant": 5.6,
+        "power": 4.5,
+        "land": 6.0,
+        "sky": 0.0,
+        "ocean": 0.4
+      }
+    },
+    {
+      "id": "Gorilla",
+      "nameEn": "Gorilla",
+      "nameZh": "大猩猩",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Jungle Vol.1",
+      "note": "臂展厚重，地面力量型",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Gorilla.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 3.0,
+        "power": 6.4,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Panda",
+      "nameEn": "Panda",
+      "nameZh": "熊猫",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Jungle Vol.1",
+      "note": "黑白圆身，可爱与体重并存",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Panda.prefab",
+      "attributes": {
+        "cute": 6.8,
+        "elegant": 3.0,
+        "power": 5.2,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Peacock",
+      "nameEn": "Peacock",
+      "nameZh": "孔雀",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Jungle Vol.1",
+      "note": "开屏羽眼，华丽顶点",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Peacock.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 6.8,
+        "power": 2.2,
+        "land": 5.6,
+        "sky": 2.2,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "RedPanda",
+      "nameEn": "RedPanda",
+      "nameZh": "小熊猫",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Jungle Vol.1",
+      "note": "环尾红毛，爬树萌物",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/RedPanda.prefab",
+      "attributes": {
+        "cute": 6.8,
+        "elegant": 4.5,
+        "power": 1.9,
+        "land": 5.6,
+        "sky": 0.4,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Sloth",
+      "nameEn": "Sloth",
+      "nameZh": "树懒",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Jungle Vol.1",
+      "note": "倒挂慢行，几乎不离树",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Sloth.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 2.2,
+        "power": 1.5,
+        "land": 5.2,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Tapir",
+      "nameEn": "Tapir",
+      "nameZh": "貘",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Jungle Vol.1",
+      "note": "长鼻粗体，喜水",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Tapir.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 3.0,
+        "power": 4.5,
+        "land": 6.0,
+        "sky": 0.0,
+        "ocean": 2.2
+      }
+    },
+    {
+      "id": "Tiger",
+      "nameEn": "Tiger",
+      "nameZh": "老虎",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Jungle Vol.1",
+      "note": "条纹大猫，陆地王者",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Tiger.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 6.4,
+        "power": 6.4,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.8
+      }
+    },
+    {
+      "id": "Arowana",
+      "nameEn": "Arowana",
+      "nameZh": "龙鱼",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "River Vol.1",
+      "note": "大鳞长须，游姿矜贵",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Arowana.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 6.0,
+        "power": 2.6,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 5.6
+      }
+    },
+    {
+      "id": "Beaver",
+      "nameEn": "Beaver",
+      "nameZh": "河狸",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "River Vol.1",
+      "note": "扁尾筑坝，半水生",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Beaver.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 2.6,
+        "power": 3.4,
+        "land": 5.2,
+        "sky": 0.0,
+        "ocean": 3.8
+      }
+    },
+    {
+      "id": "Carp",
+      "nameEn": "Carp",
+      "nameZh": "鲤鱼",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "River Vol.1",
+      "note": "淡水常见，体态朴实",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Carp.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 3.8,
+        "power": 1.9,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 5.6
+      }
+    },
+    {
+      "id": "Crocodile",
+      "nameEn": "Crocodile",
+      "nameZh": "鳄鱼",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "River Vol.1",
+      "note": "低伏长吻，水陆双强",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Crocodile.prefab",
+      "attributes": {
+        "cute": 2.2,
+        "elegant": 3.8,
+        "power": 6.4,
+        "land": 5.2,
+        "sky": 0.0,
+        "ocean": 4.9
+      }
+    },
+    {
+      "id": "Frog",
+      "nameEn": "Frog",
+      "nameZh": "青蛙",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "River Vol.1",
+      "note": "圆眼弹跳，两栖",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Frog.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 2.2,
+        "power": 1.1,
+        "land": 4.9,
+        "sky": 0.0,
+        "ocean": 4.9
+      }
+    },
+    {
+      "id": "Kingfisher",
+      "nameEn": "Kingfisher",
+      "nameZh": "翠鸟",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "River Vol.1",
+      "note": "蓝绿闪羽，俯冲入水",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Kingfisher.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 5.6,
+        "power": 1.1,
+        "land": 2.2,
+        "sky": 6.0,
+        "ocean": 1.9
+      }
+    },
+    {
+      "id": "Manatee",
+      "nameEn": "Manatee",
+      "nameZh": "海牛",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "River Vol.1",
+      "note": "圆钝温和，纯水域",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Manatee.prefab",
+      "attributes": {
+        "cute": 5.6,
+        "elegant": 3.0,
+        "power": 4.5,
+        "land": 0.4,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "SnappingTurtle",
+      "nameEn": "SnappingTurtle",
+      "nameZh": "鳄龟",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "River Vol.1",
+      "note": "硬甲突吻，水底伏击",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/SnappingTurtle.prefab",
+      "attributes": {
+        "cute": 3.0,
+        "elegant": 2.2,
+        "power": 4.1,
+        "land": 3.8,
+        "sky": 0.0,
+        "ocean": 4.9
+      }
+    },
+    {
+      "id": "Swan",
+      "nameEn": "Swan",
+      "nameZh": "天鹅",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "River Vol.1",
+      "note": "长颈弧线，优雅标杆",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Swan.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 6.8,
+        "power": 2.2,
+        "land": 2.6,
+        "sky": 4.9,
+        "ocean": 4.5
+      }
+    },
+    {
+      "id": "Clownfish",
+      "nameEn": "Clownfish",
+      "nameZh": "小丑鱼",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Sea Vol.1",
+      "note": "橙白条纹，小型礁鱼",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Clownfish.prefab",
+      "attributes": {
+        "cute": 6.0,
+        "elegant": 4.1,
+        "power": 0.8,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Crab",
+      "nameEn": "Crab",
+      "nameZh": "蟹",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Sea Vol.1",
+      "note": "横走甲壳，潮间带",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Crab.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 2.2,
+        "power": 2.2,
+        "land": 3.0,
+        "sky": 0.0,
+        "ocean": 6.0
+      }
+    },
+    {
+      "id": "Dolphin",
+      "nameEn": "Dolphin",
+      "nameZh": "海豚",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Sea Vol.1",
+      "note": "平滑流线，跃水聪明",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Dolphin.prefab",
+      "attributes": {
+        "cute": 6.4,
+        "elegant": 6.0,
+        "power": 4.9,
+        "land": 0.0,
+        "sky": 0.4,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Lobster",
+      "nameEn": "Lobster",
+      "nameZh": "龙虾",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Sea Vol.1",
+      "note": "重甲大钳，海底",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Lobster.prefab",
+      "attributes": {
+        "cute": 3.0,
+        "elegant": 2.6,
+        "power": 2.6,
+        "land": 0.8,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Orca",
+      "nameEn": "Orca",
+      "nameZh": "虎鲸",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Sea Vol.1",
+      "note": "黑白配色，海洋顶级掠食",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Orca.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 6.0,
+        "power": 6.8,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Pelican",
+      "nameEn": "Pelican",
+      "nameZh": "鹈鹕",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Sea Vol.1",
+      "note": "巨喉袋，水边滑翔",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Pelican.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 3.8,
+        "power": 2.2,
+        "land": 1.9,
+        "sky": 5.6,
+        "ocean": 3.8
+      }
+    },
+    {
+      "id": "SeaHorse",
+      "nameEn": "SeaHorse",
+      "nameZh": "海马",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Sea Vol.1",
+      "note": "直立卷尾，姿态奇特",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/SeaHorse.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 6.0,
+        "power": 0.8,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "SeaOtter",
+      "nameEn": "SeaOtter",
+      "nameZh": "海獭",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Sea Vol.1",
+      "note": "仰泳捧食，萌度极高",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/SeaOtter.prefab",
+      "attributes": {
+        "cute": 6.8,
+        "elegant": 4.1,
+        "power": 2.2,
+        "land": 1.1,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Squid",
+      "nameEn": "Squid",
+      "nameZh": "鱿鱼",
+      "megaPack": "Mega Pack Vol.2",
+      "biome": "Sea Vol.1",
+      "note": "流线外套膜，喷射游动",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Squid.prefab",
+      "attributes": {
+        "cute": 3.4,
+        "elegant": 4.5,
+        "power": 3.0,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Beluga",
+      "nameEn": "Beluga",
+      "nameZh": "白鲸",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Arctic Vol.2",
+      "note": "纯白圆额，爱发声",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Beluga.prefab",
+      "attributes": {
+        "cute": 6.0,
+        "elegant": 5.6,
+        "power": 4.5,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Cougar",
+      "nameEn": "Cougar",
+      "nameZh": "美洲狮",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Arctic Vol.2",
+      "note": "修长肌肉，独行猎手",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Cougar.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 6.0,
+        "power": 6.0,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Hare",
+      "nameEn": "Hare",
+      "nameZh": "野兔",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Arctic Vol.2",
+      "note": "长耳长腿，极速逃逸",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Hare.prefab",
+      "attributes": {
+        "cute": 5.6,
+        "elegant": 4.5,
+        "power": 1.9,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Husky",
+      "nameEn": "Husky",
+      "nameZh": "哈士奇",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Arctic Vol.2",
+      "note": "蓝眼厚毛，雪橇犬",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Husky.prefab",
+      "attributes": {
+        "cute": 6.4,
+        "elegant": 4.9,
+        "power": 4.9,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Lynx",
+      "nameEn": "Lynx",
+      "nameZh": "猞猁",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Arctic Vol.2",
+      "note": "耳簇短尾，雪地潜行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Lynx.prefab",
+      "attributes": {
+        "cute": 5.6,
+        "elegant": 5.6,
+        "power": 4.5,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Moose",
+      "nameEn": "Moose",
+      "nameZh": "驼鹿",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Arctic Vol.2",
+      "note": "掌状巨角，最大鹿类",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Moose.prefab",
+      "attributes": {
+        "cute": 3.4,
+        "elegant": 4.5,
+        "power": 6.4,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.8
+      }
+    },
+    {
+      "id": "Narwhal",
+      "nameEn": "Narwhal",
+      "nameZh": "独角鲸",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Arctic Vol.2",
+      "note": "长牙螺旋，冰海",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Narwhal.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 5.2,
+        "power": 4.9,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Puffin",
+      "nameEn": "Puffin",
+      "nameZh": "海鹦",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Arctic Vol.2",
+      "note": "彩色喙，海鸟潜捕",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Puffin.prefab",
+      "attributes": {
+        "cute": 5.6,
+        "elegant": 4.9,
+        "power": 1.5,
+        "land": 1.9,
+        "sky": 5.6,
+        "ocean": 5.2
+      }
+    },
+    {
+      "id": "SnowLeopard",
+      "nameEn": "SnowLeopard",
+      "nameZh": "雪豹",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Arctic Vol.2",
+      "note": "厚尾长身，岩壁跳跃",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/SnowLeopard.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 6.4,
+        "power": 6.0,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Alpaca",
+      "nameEn": "Alpaca",
+      "nameZh": "羊驼",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Farm Vol.2",
+      "note": "蓬松卷毛，表情呆萌",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Alpaca.prefab",
+      "attributes": {
+        "cute": 6.4,
+        "elegant": 4.5,
+        "power": 2.6,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Bull",
+      "nameEn": "Bull",
+      "nameZh": "公牛",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Farm Vol.2",
+      "note": "宽胸犄角，冲撞力强",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Bull.prefab",
+      "attributes": {
+        "cute": 3.0,
+        "elegant": 3.0,
+        "power": 6.4,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Goat",
+      "nameEn": "Goat",
+      "nameZh": "山羊",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Farm Vol.2",
+      "note": "灵巧攀爬，爱登高",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Goat.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 3.8,
+        "power": 3.0,
+        "land": 6.8,
+        "sky": 0.4,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Goose",
+      "nameEn": "Goose",
+      "nameZh": "鹅",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Farm Vol.2",
+      "note": "长颈护巢，水陆两栖",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Goose.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 4.5,
+        "power": 2.6,
+        "land": 4.9,
+        "sky": 2.2,
+        "ocean": 4.5
+      }
+    },
+    {
+      "id": "Horse",
+      "nameEn": "Horse",
+      "nameZh": "马",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Farm Vol.2",
+      "note": "长腿鬃尾，奔跑姿态最优雅",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Horse.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 6.8,
+        "power": 5.6,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Lamb",
+      "nameEn": "Lamb",
+      "nameZh": "羔羊",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Farm Vol.2",
+      "note": "刚出生绒毛，萌值满",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Lamb.prefab",
+      "attributes": {
+        "cute": 6.8,
+        "elegant": 3.8,
+        "power": 1.9,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Llama",
+      "nameEn": "Llama",
+      "nameZh": "大羊驼",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Farm Vol.2",
+      "note": "高颈挺立，负重耐行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Llama.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 4.9,
+        "power": 3.0,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Mallard",
+      "nameEn": "Mallard",
+      "nameZh": "绿头鸭",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Farm Vol.2",
+      "note": "金属绿头，水陆兼用",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Mallard.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 4.5,
+        "power": 1.5,
+        "land": 3.8,
+        "sky": 2.2,
+        "ocean": 4.9
+      }
+    },
+    {
+      "id": "Turkey",
+      "nameEn": "Turkey",
+      "nameZh": "火鸡",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Farm Vol.2",
+      "note": "尾羽展开，体型敦实",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Turkey.prefab",
+      "attributes": {
+        "cute": 3.4,
+        "elegant": 3.8,
+        "power": 3.0,
+        "land": 6.4,
+        "sky": 0.8,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Badger",
+      "nameEn": "Badger",
+      "nameZh": "獾",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Forest Vol.2",
+      "note": "黑白脸纹，前爪掘土",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Badger.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 2.6,
+        "power": 3.8,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Bear",
+      "nameEn": "Bear",
+      "nameZh": "熊",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Forest Vol.2",
+      "note": "庞大体格，站立威慑",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Bear.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 3.0,
+        "power": 6.8,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 1.5
+      }
+    },
+    {
+      "id": "Cardinal",
+      "nameEn": "Cardinal",
+      "nameZh": "北美红雀",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Forest Vol.2",
+      "note": "通体鲜红，小型鸣禽",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Cardinal.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 5.2,
+        "power": 1.1,
+        "land": 3.8,
+        "sky": 6.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Deer",
+      "nameEn": "Deer",
+      "nameZh": "鹿",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Forest Vol.2",
+      "note": "细腿长颈，跳跃轻盈",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Deer.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 6.4,
+        "power": 3.4,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Lemur",
+      "nameEn": "Lemur",
+      "nameZh": "狐猴",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Forest Vol.2",
+      "note": "环尾大眼，树上活动",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Lemur.prefab",
+      "attributes": {
+        "cute": 5.6,
+        "elegant": 3.8,
+        "power": 1.9,
+        "land": 5.6,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Marten",
+      "nameEn": "Marten",
+      "nameZh": "貂",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Forest Vol.2",
+      "note": "纤长灵巧，树间窜行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Marten.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 4.1,
+        "power": 2.2,
+        "land": 6.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Mole",
+      "nameEn": "Mole",
+      "nameZh": "鼹鼠",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Forest Vol.2",
+      "note": "铲爪盲眼，地下生活",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Mole.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 1.5,
+        "power": 1.5,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Skunk",
+      "nameEn": "Skunk",
+      "nameZh": "臭鼬",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Forest Vol.2",
+      "note": "黑白条纹，尾喷防御",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Skunk.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 2.2,
+        "power": 2.6,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Toucan",
+      "nameEn": "Toucan",
+      "nameZh": "巨嘴鸟",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Forest Vol.2",
+      "note": "巨大彩喙，雨林飞行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Toucan.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 5.2,
+        "power": 1.9,
+        "land": 3.0,
+        "sky": 6.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Chameleon",
+      "nameEn": "Chameleon",
+      "nameZh": "变色龙",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Pets Vol.2",
+      "note": "卷尾慢行，变色伪装",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Chameleon.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 4.1,
+        "power": 1.5,
+        "land": 5.2,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Chipmunk",
+      "nameEn": "Chipmunk",
+      "nameZh": "花栗鼠",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Pets Vol.2",
+      "note": "条纹小身，颊囊鼓鼓",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Chipmunk.prefab",
+      "attributes": {
+        "cute": 6.4,
+        "elegant": 3.0,
+        "power": 1.1,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Ferret",
+      "nameEn": "Ferret",
+      "nameZh": "雪貂",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Pets Vol.2",
+      "note": "细长活泼，地面钻探",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Ferret.prefab",
+      "attributes": {
+        "cute": 5.6,
+        "elegant": 3.8,
+        "power": 2.2,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Hamster",
+      "nameEn": "Hamster",
+      "nameZh": "仓鼠",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Pets Vol.2",
+      "note": "最圆最软的掌心宠",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Hamster.prefab",
+      "attributes": {
+        "cute": 6.8,
+        "elegant": 2.2,
+        "power": 0.8,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Hedgehog",
+      "nameEn": "Hedgehog",
+      "nameZh": "刺猬",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Pets Vol.2",
+      "note": "尖刺球体，遇险蜷缩",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Hedgehog.prefab",
+      "attributes": {
+        "cute": 6.0,
+        "elegant": 2.2,
+        "power": 1.9,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Iguana",
+      "nameEn": "Iguana",
+      "nameZh": "鬣蜥",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Pets Vol.2",
+      "note": "背棘大鳞，爬行稳",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Iguana.prefab",
+      "attributes": {
+        "cute": 3.4,
+        "elegant": 3.4,
+        "power": 2.6,
+        "land": 5.6,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Monkey",
+      "nameEn": "Monkey",
+      "nameZh": "猴子",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Pets Vol.2",
+      "note": "长尾灵巧，善攀爬",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Monkey.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 4.1,
+        "power": 3.8,
+        "land": 6.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Python",
+      "nameEn": "Python",
+      "nameZh": "蟒蛇",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Pets Vol.2",
+      "note": "粗长缠绕，绞杀力量",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Python.prefab",
+      "attributes": {
+        "cute": 2.6,
+        "elegant": 4.9,
+        "power": 4.9,
+        "land": 5.6,
+        "sky": 0.0,
+        "ocean": 0.4
+      }
+    },
+    {
+      "id": "Squirrel",
+      "nameEn": "Squirrel",
+      "nameZh": "松鼠",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Pets Vol.2",
+      "note": "大尾巴，树上树下",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Squirrel.prefab",
+      "attributes": {
+        "cute": 6.4,
+        "elegant": 3.8,
+        "power": 1.1,
+        "land": 6.8,
+        "sky": 0.4,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Antelope",
+      "nameEn": "Antelope",
+      "nameZh": "羚羊",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Safari Vol.2",
+      "note": "轻巧鹿角身段，极速",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Antelope.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 6.4,
+        "power": 3.4,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Baboon",
+      "nameEn": "Baboon",
+      "nameZh": "狒狒",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Safari Vol.2",
+      "note": "长吻粗壮，群居地面",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Baboon.prefab",
+      "attributes": {
+        "cute": 3.4,
+        "elegant": 3.0,
+        "power": 4.5,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Bison",
+      "nameEn": "Bison",
+      "nameZh": "野牛",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Safari Vol.2",
+      "note": "前躯巨大，冲撞厚重",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Bison.prefab",
+      "attributes": {
+        "cute": 3.4,
+        "elegant": 3.4,
+        "power": 6.8,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Giraffe",
+      "nameEn": "Giraffe",
+      "nameZh": "长颈鹿",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Safari Vol.2",
+      "note": "最长颈长腿，步态舒展",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Giraffe.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 6.8,
+        "power": 4.9,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Jackal",
+      "nameEn": "Jackal",
+      "nameZh": "胡狼",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Safari Vol.2",
+      "note": "瘦小机敏，跟随觅食",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Jackal.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 4.5,
+        "power": 4.1,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Lion",
+      "nameEn": "Lion",
+      "nameZh": "狮子",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Safari Vol.2",
+      "note": "鬃毛威严，草原之王",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Lion.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 6.8,
+        "power": 6.8,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Lioness",
+      "nameEn": "Lioness",
+      "nameZh": "母狮",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Safari Vol.2",
+      "note": "精瘦肌肉，实际主猎",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Lioness.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 6.4,
+        "power": 6.0,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Serval",
+      "nameEn": "Serval",
+      "nameZh": "薮猫",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Safari Vol.2",
+      "note": "长腿大耳，跳跃捕猎",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Serval.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 6.0,
+        "power": 4.1,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Wildebeest",
+      "nameEn": "Wildebeest",
+      "nameZh": "角马",
+      "megaPack": "Mega Pack Vol.3",
+      "biome": "Safari Vol.2",
+      "note": "粗颈弯角，群迁",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Wildebeest.prefab",
+      "attributes": {
+        "cute": 3.0,
+        "elegant": 3.8,
+        "power": 5.2,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "FennecFox",
+      "nameEn": "FennecFox",
+      "nameZh": "耳廓狐",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Desert Vol.2",
+      "note": "超大耳萌脸，沙漠小型",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/FennecFox.prefab",
+      "attributes": {
+        "cute": 6.8,
+        "elegant": 4.5,
+        "power": 3.0,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Gemsbok",
+      "nameEn": "Gemsbok",
+      "nameZh": "剑羚",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Desert Vol.2",
+      "note": "直长刺角，耐旱奔驰",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Gemsbok.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 6.0,
+        "power": 4.1,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Jackrabbit",
+      "nameEn": "Jackrabbit",
+      "nameZh": "长耳大野兔",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Desert Vol.2",
+      "note": "超长耳与后腿",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Jackrabbit.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 4.9,
+        "power": 1.9,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Javelina",
+      "nameEn": "Javelina",
+      "nameZh": "西猯",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Desert Vol.2",
+      "note": "粗颈獠牙，荒漠野猪",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Javelina.prefab",
+      "attributes": {
+        "cute": 3.0,
+        "elegant": 2.2,
+        "power": 4.1,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Jerboa",
+      "nameEn": "Jerboa",
+      "nameZh": "跳鼠",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Desert Vol.2",
+      "note": "超长后腿跳跃，极小",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Jerboa.prefab",
+      "attributes": {
+        "cute": 5.6,
+        "elegant": 3.4,
+        "power": 0.8,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Meerkat",
+      "nameEn": "Meerkat",
+      "nameZh": "狐獴",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Desert Vol.2",
+      "note": "直立哨兵，群居呆萌",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Meerkat.prefab",
+      "attributes": {
+        "cute": 6.4,
+        "elegant": 4.1,
+        "power": 1.9,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Porcupine",
+      "nameEn": "Porcupine",
+      "nameZh": "豪猪",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Desert Vol.2",
+      "note": "全身棘刺，防御姿态",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Porcupine.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 2.2,
+        "power": 3.4,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Vulture",
+      "nameEn": "Vulture",
+      "nameZh": "秃鹫",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Desert Vol.2",
+      "note": "宽翼盘旋，形象不佳",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Vulture.prefab",
+      "attributes": {
+        "cute": 1.9,
+        "elegant": 4.5,
+        "power": 4.1,
+        "land": 1.5,
+        "sky": 6.8,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Woodpecker",
+      "nameEn": "Woodpecker",
+      "nameZh": "啄木鸟",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Desert Vol.2",
+      "note": "直上攀树，凿木取虫",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Woodpecker.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 4.1,
+        "power": 1.9,
+        "land": 3.4,
+        "sky": 6.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Bandicoot",
+      "nameEn": "Bandicoot",
+      "nameZh": "袋狸",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Island Vol.2",
+      "note": "尖吻小袋类，地面掘食",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Bandicoot.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 2.6,
+        "power": 2.2,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Dingo",
+      "nameEn": "Dingo",
+      "nameZh": "澳洲野犬",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Island Vol.2",
+      "note": "黄褐修长，群猎",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Dingo.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 4.5,
+        "power": 4.9,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Echidna",
+      "nameEn": "Echidna",
+      "nameZh": "针鼹",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Island Vol.2",
+      "note": "刺背长舌，缓慢掘土",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Echidna.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 2.2,
+        "power": 2.6,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "FlyingFox",
+      "nameEn": "FlyingFox",
+      "nameZh": "狐蝠",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Island Vol.2",
+      "note": "大翼膜，夜飞果食",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/FlyingFox.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 3.8,
+        "power": 1.9,
+        "land": 1.9,
+        "sky": 6.8,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "FrillNeckedLizard",
+      "nameEn": "FrillNeckedLizard",
+      "nameZh": "伞蜥",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Island Vol.2",
+      "note": "张开颈伞威慑",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/FrillNeckedLizard.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 3.4,
+        "power": 2.2,
+        "land": 6.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Kakapo",
+      "nameEn": "Kakapo",
+      "nameZh": "鸮鹦鹉",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Island Vol.2",
+      "note": "胖圆绿羽，不会飞",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Kakapo.prefab",
+      "attributes": {
+        "cute": 5.6,
+        "elegant": 3.4,
+        "power": 1.5,
+        "land": 5.6,
+        "sky": 1.1,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Kiwi",
+      "nameEn": "Kiwi",
+      "nameZh": "几维鸟",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Island Vol.2",
+      "note": "无翼长喙，夜行地面",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Kiwi.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 2.2,
+        "power": 1.5,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Numbat",
+      "nameEn": "Numbat",
+      "nameZh": "袋食蚁兽",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Island Vol.2",
+      "note": "条纹细身，专食白蚁",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Numbat.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 3.0,
+        "power": 1.1,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Quail",
+      "nameEn": "Quail",
+      "nameZh": "鹌鹑",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Island Vol.2",
+      "note": "圆胖小禽，短距低飞",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Quail.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 3.8,
+        "power": 1.1,
+        "land": 6.0,
+        "sky": 1.5,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Adder",
+      "nameEn": "Adder",
+      "nameZh": "蝰蛇",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Jungle Vol.2",
+      "note": "粗短花纹，伏击毒牙",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Adder.prefab",
+      "attributes": {
+        "cute": 2.2,
+        "elegant": 4.5,
+        "power": 3.4,
+        "land": 5.6,
+        "sky": 0.0,
+        "ocean": 0.4
+      }
+    },
+    {
+      "id": "Chimp",
+      "nameEn": "Chimp",
+      "nameZh": "黑猩猩",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Jungle Vol.2",
+      "note": "臂长灵活，会使用工具",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Chimp.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 3.4,
+        "power": 5.2,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Gaur",
+      "nameEn": "Gaur",
+      "nameZh": "印度野牛",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Jungle Vol.2",
+      "note": "最大野牛，肩峰厚重",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Gaur.prefab",
+      "attributes": {
+        "cute": 2.6,
+        "elegant": 3.0,
+        "power": 6.8,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Jaguar",
+      "nameEn": "Jaguar",
+      "nameZh": "美洲豹",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Jungle Vol.2",
+      "note": "斑纹大猫，善游泳",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Jaguar.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 6.4,
+        "power": 6.4,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 2.2
+      }
+    },
+    {
+      "id": "Leopard",
+      "nameEn": "Leopard",
+      "nameZh": "花豹",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Jungle Vol.2",
+      "note": "花斑修长，会上树",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Leopard.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 6.4,
+        "power": 6.0,
+        "land": 6.8,
+        "sky": 0.0,
+        "ocean": 0.4
+      }
+    },
+    {
+      "id": "Macaw",
+      "nameEn": "Macaw",
+      "nameZh": "金刚鹦鹉",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Jungle Vol.2",
+      "note": "长尾大彩羽，雨林飞行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Macaw.prefab",
+      "attributes": {
+        "cute": 4.9,
+        "elegant": 6.0,
+        "power": 2.2,
+        "land": 3.8,
+        "sky": 6.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "MonitorLizard",
+      "nameEn": "MonitorLizard",
+      "nameZh": "巨蜥",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Jungle Vol.2",
+      "note": "长身分叉舌，善水",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/MonitorLizard.prefab",
+      "attributes": {
+        "cute": 2.6,
+        "elegant": 3.4,
+        "power": 4.1,
+        "land": 6.0,
+        "sky": 0.0,
+        "ocean": 3.0
+      }
+    },
+    {
+      "id": "Mousedeer",
+      "nameEn": "Mousedeer",
+      "nameZh": "鼷鹿",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Jungle Vol.2",
+      "note": "极小鹿科，隐秘穿行",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Mousedeer.prefab",
+      "attributes": {
+        "cute": 5.6,
+        "elegant": 4.9,
+        "power": 1.1,
+        "land": 6.4,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "OrangUtan",
+      "nameEn": "OrangUtan",
+      "nameZh": "红毛猩猩",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Jungle Vol.2",
+      "note": "长臂红毛，树上生活",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/OrangUtan.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 3.4,
+        "power": 5.6,
+        "land": 5.6,
+        "sky": 0.0,
+        "ocean": 0.0
+      }
+    },
+    {
+      "id": "Alligator",
+      "nameEn": "Alligator",
+      "nameZh": "短吻鳄",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "River Vol.2",
+      "note": "低伏宽吻，水陆伏击",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Alligator.prefab",
+      "attributes": {
+        "cute": 2.2,
+        "elegant": 3.4,
+        "power": 6.0,
+        "land": 5.2,
+        "sky": 0.0,
+        "ocean": 4.1
+      }
+    },
+    {
+      "id": "Bass",
+      "nameEn": "Bass",
+      "nameZh": "鲈鱼",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "River Vol.2",
+      "note": "淡水掠食鱼，体态结实",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Bass.prefab",
+      "attributes": {
+        "cute": 3.0,
+        "elegant": 3.4,
+        "power": 2.2,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 5.6
+      }
+    },
+    {
+      "id": "Capybara",
+      "nameEn": "Capybara",
+      "nameZh": "水豚",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "River Vol.2",
+      "note": "世界最大啮齿，温和泡水",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Capybara.prefab",
+      "attributes": {
+        "cute": 6.0,
+        "elegant": 2.6,
+        "power": 3.8,
+        "land": 5.6,
+        "sky": 0.0,
+        "ocean": 3.8
+      }
+    },
+    {
+      "id": "Catfish",
+      "nameEn": "Catfish",
+      "nameZh": "鲶鱼",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "River Vol.2",
+      "note": "触须底栖，淡水",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Catfish.prefab",
+      "attributes": {
+        "cute": 2.6,
+        "elegant": 3.0,
+        "power": 2.6,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 5.6
+      }
+    },
+    {
+      "id": "Mudskipper",
+      "nameEn": "Mudskipper",
+      "nameZh": "弹涂鱼",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "River Vol.2",
+      "note": "胸鳍撑地，滩涂跳跃",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Mudskipper.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 2.2,
+        "power": 1.1,
+        "land": 4.9,
+        "sky": 0.0,
+        "ocean": 4.1
+      }
+    },
+    {
+      "id": "Otter",
+      "nameEn": "Otter",
+      "nameZh": "水獭",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "River Vol.2",
+      "note": "水陆双栖，捧食可爱",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Otter.prefab",
+      "attributes": {
+        "cute": 6.4,
+        "elegant": 4.9,
+        "power": 3.0,
+        "land": 3.0,
+        "sky": 0.0,
+        "ocean": 5.6
+      }
+    },
+    {
+      "id": "Piranha",
+      "nameEn": "Piranha",
+      "nameZh": "食人鱼",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "River Vol.2",
+      "note": "锯齿集群，形象凶",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Piranha.prefab",
+      "attributes": {
+        "cute": 1.9,
+        "elegant": 3.4,
+        "power": 3.4,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.0
+      }
+    },
+    {
+      "id": "RiverDolphin",
+      "nameEn": "RiverDolphin",
+      "nameZh": "亚河豚",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "River Vol.2",
+      "note": "粉灰体色，淡水豚",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/RiverDolphin.prefab",
+      "attributes": {
+        "cute": 5.6,
+        "elegant": 5.6,
+        "power": 4.5,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.4
+      }
+    },
+    {
+      "id": "Shoebill",
+      "nameEn": "Shoebill",
+      "nameZh": "鲸头鹳",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "River Vol.2",
+      "note": "巨鞋状喙，湿地站立",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Shoebill.prefab",
+      "attributes": {
+        "cute": 3.0,
+        "elegant": 4.9,
+        "power": 3.0,
+        "land": 3.4,
+        "sky": 5.6,
+        "ocean": 3.0
+      }
+    },
+    {
+      "id": "Jellyfish",
+      "nameEn": "Jellyfish",
+      "nameZh": "水母",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Sea Vol.2",
+      "note": "半透明伞状，漂浮优雅",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Jellyfish.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 6.0,
+        "power": 0.8,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Octopus",
+      "nameEn": "Octopus",
+      "nameZh": "章鱼",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Sea Vol.2",
+      "note": "八腕柔韧，聪明",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Octopus.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 5.2,
+        "power": 3.4,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Prawn",
+      "nameEn": "Prawn",
+      "nameZh": "大虾",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Sea Vol.2",
+      "note": "弯曲甲壳，底层",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Prawn.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 2.6,
+        "power": 1.1,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Salmon",
+      "nameEn": "Salmon",
+      "nameZh": "三文鱼",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Sea Vol.2",
+      "note": "银红体色，洄游力强",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Salmon.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 5.2,
+        "power": 3.4,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.4
+      }
+    },
+    {
+      "id": "Sardine",
+      "nameEn": "Sardine",
+      "nameZh": "沙丁鱼",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Sea Vol.2",
+      "note": "群游细鳞",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Sardine.prefab",
+      "attributes": {
+        "cute": 3.8,
+        "elegant": 4.1,
+        "power": 0.8,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Seagull",
+      "nameEn": "Seagull",
+      "nameZh": "海鸥",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Sea Vol.2",
+      "note": "白羽灰翼，海陆通吃",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Seagull.prefab",
+      "attributes": {
+        "cute": 4.1,
+        "elegant": 4.9,
+        "power": 1.9,
+        "land": 2.2,
+        "sky": 6.0,
+        "ocean": 4.5
+      }
+    },
+    {
+      "id": "Tuna",
+      "nameEn": "Tuna",
+      "nameZh": "金枪鱼",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Sea Vol.2",
+      "note": "纺锤体型，高速巡游",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Tuna.prefab",
+      "attributes": {
+        "cute": 3.0,
+        "elegant": 5.6,
+        "power": 4.5,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    },
+    {
+      "id": "Turtle",
+      "nameEn": "Turtle",
+      "nameZh": "海龟",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Sea Vol.2",
+      "note": "扁甲鳍肢，远洋洄游",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Turtle.prefab",
+      "attributes": {
+        "cute": 5.2,
+        "elegant": 4.5,
+        "power": 3.0,
+        "land": 2.2,
+        "sky": 0.0,
+        "ocean": 6.4
+      }
+    },
+    {
+      "id": "Whale",
+      "nameEn": "Whale",
+      "nameZh": "鲸",
+      "megaPack": "Mega Pack Vol.4",
+      "biome": "Sea Vol.2",
+      "note": "体型最大，摆尾优雅",
+      "prefab": "Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Whale.prefab",
+      "attributes": {
+        "cute": 4.5,
+        "elegant": 6.0,
+        "power": 6.8,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 6.8
+      }
+    }
+  ],
+  "adjustment": {
+    "factor": 0.75,
+    "reference": "Docs/HerbDesign/草药名单与六维属性.md",
+    "rationale": "对齐草药强度：草药单维上限 2/3/4，传说单株总和 19；动物下调后单维上限 6.8、总和均值约 19.6"
+  }
+}

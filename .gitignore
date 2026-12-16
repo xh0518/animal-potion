@@ -1,0 +1,46 @@
+# Unity / Tuanjie generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.aab
+*.unitypackage
+*.app
+# VibeLab local state
+.vibelab/
+# VibeLab publishing assets (uploaded by pico-release-cli, not committed).
+# NOTE: on Windows the publishing 'assets/' folder is the same directory as Unity's 'Assets/',
+# so we ignore the individual publishing files instead of the whole folder.
+/Assets/icon.jpg
+/Assets/icon.jpeg
+/Assets/icon.png
+/Assets/landscape.jpg
+/Assets/landscape.jpeg
+/Assets/landscape.png
+/Assets/detail-*.jpg
+/Assets/detail-*.jpeg
+/Assets/detail-*.png
+/Assets/demo*.mp4
+/Assets/*-cover.png
+# dev tooling / AI editor local data (contains host absolute paths; not part of the game source)
+.codely-cli/
+Tools/
+Docs/
+/Assets/VRTemplateAssets/Tutorial/TutorialLayout.wlt

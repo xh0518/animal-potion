@@ -1,0 +1,505 @@
+{
+  "schema": "potionlab.herb-attributes/v1",
+  "source": "Docs/HerbDesign/草药名单与六维属性.md",
+  "scale": {
+    "min": 0,
+    "max": 9,
+    "decimals": 1
+  },
+  "axisOrder": [
+    "cute",
+    "elegant",
+    "power",
+    "land",
+    "sky",
+    "ocean"
+  ],
+  "axisNamesZh": [
+    "可爱",
+    "优雅",
+    "力量",
+    "陆地",
+    "天空",
+    "海洋"
+  ],
+  "tiers": [
+    {
+      "id": "common",
+      "nameZh": "普通",
+      "maxAxis": 2,
+      "sumRange": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "rare",
+      "nameZh": "优秀",
+      "maxAxis": 3,
+      "sumRange": [
+        9,
+        12
+      ]
+    },
+    {
+      "id": "elite",
+      "nameZh": "精英",
+      "maxAxis": 4,
+      "sumRange": [
+        13,
+        16
+      ]
+    },
+    {
+      "id": "legendary",
+      "nameZh": "传说",
+      "maxAxis": 4,
+      "sumRange": [
+        19,
+        19
+      ]
+    }
+  ],
+  "herbs": [
+    {
+      "id": "H01",
+      "nameZh": "绒球草",
+      "tier": "普通",
+      "role": "偏可爱",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 0.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 2.0,
+        "elegant": 1.0,
+        "power": 1.0,
+        "land": 1.0,
+        "sky": 1.0,
+        "ocean": 1.0
+      }
+    },
+    {
+      "id": "H02",
+      "nameZh": "露珠薄荷",
+      "tier": "普通",
+      "role": "偏海洋",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 0.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 1.0,
+        "elegant": 1.0,
+        "power": 1.0,
+        "land": 1.0,
+        "sky": 1.0,
+        "ocean": 2.0
+      }
+    },
+    {
+      "id": "H03",
+      "nameZh": "石皮苔",
+      "tier": "普通",
+      "role": "偏陆地",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 0.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 1.0,
+        "elegant": 1.0,
+        "power": 1.0,
+        "land": 2.0,
+        "sky": 1.0,
+        "ocean": 1.0
+      }
+    },
+    {
+      "id": "H04",
+      "nameZh": "微风铃兰",
+      "tier": "普通",
+      "role": "偏天空",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 0.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 1.0,
+        "elegant": 1.0,
+        "power": 1.0,
+        "land": 1.0,
+        "sky": 2.0,
+        "ocean": 1.0
+      }
+    },
+    {
+      "id": "H05",
+      "nameZh": "暖根薯",
+      "tier": "普通",
+      "role": "力量+陆地",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 0.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 1.0,
+        "elegant": 1.0,
+        "power": 2.0,
+        "land": 2.0,
+        "sky": 1.0,
+        "ocean": 1.0
+      }
+    },
+    {
+      "id": "H06",
+      "nameZh": "萤火菇",
+      "tier": "普通",
+      "role": "可爱+天空",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 0.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 2.0,
+        "elegant": 1.0,
+        "power": 1.0,
+        "land": 1.0,
+        "sky": 2.0,
+        "ocean": 1.0
+      }
+    },
+    {
+      "id": "H07",
+      "nameZh": "雾隐藤",
+      "tier": "普通",
+      "role": "优雅+海洋",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 0.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 1.0,
+        "elegant": 2.0,
+        "power": 1.0,
+        "land": 1.0,
+        "sky": 1.0,
+        "ocean": 2.0
+      }
+    },
+    {
+      "id": "H08",
+      "nameZh": "铁须草",
+      "tier": "普通",
+      "role": "均衡垫底",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 0.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 1.0,
+        "elegant": 1.0,
+        "power": 1.0,
+        "land": 1.0,
+        "sky": 1.0,
+        "ocean": 1.0
+      }
+    },
+    {
+      "id": "H09",
+      "nameZh": "月纱花",
+      "tier": "优秀",
+      "role": "优雅+天空",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 1.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 1.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 2.0,
+        "elegant": 3.0,
+        "power": 1.0,
+        "land": 1.0,
+        "sky": 3.0,
+        "ocean": 2.0
+      }
+    },
+    {
+      "id": "H10",
+      "nameZh": "潮汐海藻",
+      "tier": "优秀",
+      "role": "偏海洋",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 0.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 1.0
+      },
+      "ground": {
+        "cute": 1.0,
+        "elegant": 1.0,
+        "power": 1.0,
+        "land": 1.0,
+        "sky": 2.0,
+        "ocean": 3.0
+      }
+    },
+    {
+      "id": "H11",
+      "nameZh": "岩心仙人掌",
+      "tier": "优秀",
+      "role": "力量+陆地",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 0.0,
+        "power": 1.0,
+        "land": 1.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 1.0,
+        "elegant": 1.0,
+        "power": 3.0,
+        "land": 3.0,
+        "sky": 1.0,
+        "ocean": 1.0
+      }
+    },
+    {
+      "id": "H12",
+      "nameZh": "云绒棉",
+      "tier": "优秀",
+      "role": "可爱+天空",
+      "initial": {
+        "cute": 1.0,
+        "elegant": 0.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 1.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 3.0,
+        "elegant": 2.0,
+        "power": 1.0,
+        "land": 1.0,
+        "sky": 3.0,
+        "ocean": 1.0
+      }
+    },
+    {
+      "id": "H13",
+      "nameZh": "蜜光浆果",
+      "tier": "优秀",
+      "role": "可爱+力量",
+      "initial": {
+        "cute": 1.0,
+        "elegant": 0.0,
+        "power": 1.0,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 3.0,
+        "elegant": 1.0,
+        "power": 3.0,
+        "land": 1.0,
+        "sky": 1.0,
+        "ocean": 1.0
+      }
+    },
+    {
+      "id": "H14",
+      "nameZh": "幽影兰",
+      "tier": "优秀",
+      "role": "优雅+海洋",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 1.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 1.0
+      },
+      "ground": {
+        "cute": 1.0,
+        "elegant": 3.0,
+        "power": 1.0,
+        "land": 1.0,
+        "sky": 1.0,
+        "ocean": 3.0
+      }
+    },
+    {
+      "id": "H15",
+      "nameZh": "龙血棘",
+      "tier": "精英",
+      "role": "力量+陆地",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 0.0,
+        "power": 1.0,
+        "land": 1.0,
+        "sky": 0.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 1.0,
+        "elegant": 2.0,
+        "power": 4.0,
+        "land": 3.0,
+        "sky": 2.0,
+        "ocean": 1.0
+      }
+    },
+    {
+      "id": "H16",
+      "nameZh": "星尘蒲公英",
+      "tier": "精英",
+      "role": "可爱+天空",
+      "initial": {
+        "cute": 1.0,
+        "elegant": 0.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 1.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 4.0,
+        "elegant": 2.0,
+        "power": 1.0,
+        "land": 1.0,
+        "sky": 4.0,
+        "ocean": 2.0
+      }
+    },
+    {
+      "id": "H17",
+      "nameZh": "冰晶睡莲",
+      "tier": "精英",
+      "role": "优雅+海洋",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 1.0,
+        "power": 0.0,
+        "land": 0.0,
+        "sky": 0.0,
+        "ocean": 1.0
+      },
+      "ground": {
+        "cute": 2.0,
+        "elegant": 4.0,
+        "power": 1.0,
+        "land": 2.0,
+        "sky": 2.0,
+        "ocean": 4.0
+      }
+    },
+    {
+      "id": "H18",
+      "nameZh": "世界树幼苗",
+      "tier": "精英",
+      "role": "均衡·终极触媒",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 0.0,
+        "power": 0.0,
+        "land": 1.0,
+        "sky": 1.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 2.0,
+        "elegant": 2.0,
+        "power": 3.0,
+        "land": 3.0,
+        "sky": 3.0,
+        "ocean": 3.0
+      }
+    },
+    {
+      "id": "H19",
+      "nameZh": "星辉龙息花",
+      "tier": "传说",
+      "role": "可爱+力量+天空",
+      "initial": {
+        "cute": 1.0,
+        "elegant": 0.0,
+        "power": 1.0,
+        "land": 0.0,
+        "sky": 1.0,
+        "ocean": 0.0
+      },
+      "ground": {
+        "cute": 4.0,
+        "elegant": 3.0,
+        "power": 4.0,
+        "land": 2.0,
+        "sky": 4.0,
+        "ocean": 2.0
+      }
+    },
+    {
+      "id": "H20",
+      "nameZh": "深渊月珊瑚",
+      "tier": "传说",
+      "role": "优雅+陆地+海洋",
+      "initial": {
+        "cute": 0.0,
+        "elegant": 1.0,
+        "power": 0.0,
+        "land": 1.0,
+        "sky": 0.0,
+        "ocean": 1.0
+      },
+      "ground": {
+        "cute": 3.0,
+        "elegant": 4.0,
+        "power": 2.0,
+        "land": 4.0,
+        "sky": 2.0,
+        "ocean": 4.0
+      }
+    }
+  ]
+}

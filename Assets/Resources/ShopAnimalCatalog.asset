@@ -1,0 +1,2715 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26ee99afc8378af4d843e54df92a97c6, type: 3}
+  m_Name: ShopAnimalCatalog
+  m_EditorClassIdentifier: 
+  entries:
+  - id: ArcticFox
+    nameZh: "\u5317\u6781\u72D0"
+    biome: Arctic Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/ArcticFox.prefab
+    prefab: {fileID: 1151780109614451374, guid: 8640f86cc1cb10448814047cfd71eec9, type: 3}
+    albedo: {fileID: 2800000, guid: 50539f23a552a4c468e1ca22153b5fd1, type: 3}
+    attributes:
+      values:
+      - 6.4
+      - 4.5
+      - 3
+      - 6.4
+      - 0
+      - 0.8
+    quality: 4
+  - id: Ox
+    nameZh: "\u7266\u725B"
+    biome: Arctic Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/Ox.prefab
+    prefab: {fileID: 5810342360009038440, guid: 8459140a28c7eac4d8b170b721453d02, type: 3}
+    albedo: {fileID: 2800000, guid: 7f954bfb96cf81b45b9ac72ca68e89ce, type: 3}
+    attributes:
+      values:
+      - 3
+      - 2.2
+      - 6.4
+      - 6.8
+      - 0
+      - 0
+    quality: 2
+  - id: Penguin
+    nameZh: "\u4F01\u9E45"
+    biome: Arctic Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/Penguin.prefab
+    prefab: {fileID: 8254281921942646361, guid: add5ab1cca4ee994d9f396d44d51bc66, type: 3}
+    albedo: {fileID: 2800000, guid: ac1df60d296dbfb4aace5eecabf3540c, type: 3}
+    attributes:
+      values:
+      - 6.8
+      - 4.1
+      - 1.5
+      - 3.8
+      - 0.4
+      - 6
+    quality: 5
+  - id: PolarBear
+    nameZh: "\u5317\u6781\u718A"
+    biome: Arctic Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/PolarBear.prefab
+    prefab: {fileID: 5242262990446593650, guid: 13010ba8a92e1e84094704ebcf1e34cc, type: 3}
+    albedo: {fileID: 2800000, guid: f24f5fc0e2e9dd64babb51dff99df551, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 3
+      - 6.8
+      - 6
+      - 0
+      - 3
+    quality: 5
+  - id: Reindeer
+    nameZh: "\u9A6F\u9E7F"
+    biome: Arctic Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/Reindeer.prefab
+    prefab: {fileID: 7931499906628897299, guid: 8d4ecaf818d6b504f991a963a30e58d7, type: 3}
+    albedo: {fileID: 2800000, guid: 9bccc96d18d2e984cb0b9a24296c7870, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 5.2
+      - 4.5
+      - 6.8
+      - 0
+      - 0
+    quality: 4
+  - id: SeaLion
+    nameZh: "\u6D77\u72EE"
+    biome: Arctic Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/SeaLion.prefab
+    prefab: {fileID: 9112781791590713366, guid: 981931ef30c4eff4eaa909f3b0793909, type: 3}
+    albedo: {fileID: 2800000, guid: f1c297e5fecfba64f961c28e25d06d71, type: 3}
+    attributes:
+      values:
+      - 5.6
+      - 4.9
+      - 4.5
+      - 3
+      - 0
+      - 6.8
+    quality: 5
+  - id: SnowOwl
+    nameZh: "\u96EA\u9E2E"
+    biome: Arctic Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/SnowOwl.prefab
+    prefab: {fileID: 1827395303274645731, guid: 634621baf25bee446aa4118c5f65e196, type: 3}
+    albedo: {fileID: 2800000, guid: f45d07bf153ef0e4a99d8827961819d3, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 6
+      - 2.6
+      - 1.5
+      - 6.8
+      - 0
+    quality: 4
+  - id: SnowWeasel
+    nameZh: "\u767D\u9F2C"
+    biome: Arctic Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/SnowWeasel.prefab
+    prefab: {fileID: 743696182183921130, guid: 916e6e9d024ac9b4e8a2b7d8fd285cb4, type: 3}
+    albedo: {fileID: 2800000, guid: a7265b38fe3af5744b52d205d73fe6ea, type: 3}
+    attributes:
+      values:
+      - 6
+      - 4.1
+      - 2.2
+      - 6
+      - 0
+      - 0.4
+    quality: 2
+  - id: Walrus
+    nameZh: "\u6D77\u8C61"
+    biome: Arctic Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Arctic Vol.1/Prefabs/Walrus.prefab
+    prefab: {fileID: 6862797009634237114, guid: 45dd76ea3e48f1b4f9ee53f144721d54, type: 3}
+    albedo: {fileID: 2800000, guid: b80eb93e9e4aba544974cbdf2434e7a9, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 1.9
+      - 6
+      - 2.2
+      - 0
+      - 6.8
+    quality: 4
+  - id: Buffalo
+    nameZh: "\u6C34\u725B"
+    biome: Farm Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Buffalo.prefab
+    prefab: {fileID: 5819723729251989258, guid: b4d5b18ce23edfa48863e3da839a234d, type: 3}
+    albedo: {fileID: 2800000, guid: aa2d6a2f5cc580e4cb1fc39de514ca9a, type: 3}
+    attributes:
+      values:
+      - 3.4
+      - 2.2
+      - 6.4
+      - 6.8
+      - 0
+      - 1.1
+    quality: 3
+  - id: Chick
+    nameZh: "\u5C0F\u9E21"
+    biome: Farm Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Chick.prefab
+    prefab: {fileID: 1456184079256393488, guid: 1ae02f7b6b2be4f4b9eb9e14b04ff15b, type: 3}
+    albedo: {fileID: 2800000, guid: d6649ae5c23dcef4b875151b385e9a95, type: 3}
+    attributes:
+      values:
+      - 6.8
+      - 2.2
+      - 0.8
+      - 5.2
+      - 1.1
+      - 0
+    quality: 1
+  - id: Cow
+    nameZh: "\u5976\u725B"
+    biome: Farm Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Cow.prefab
+    prefab: {fileID: 9116405503289804702, guid: 85acfb44f37fd1745b008cb201ffedf7, type: 3}
+    albedo: {fileID: 2800000, guid: cb74fac32aed5c243bd87f354c7e3111, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 3
+      - 4.5
+      - 6.8
+      - 0
+      - 0
+    quality: 2
+  - id: Donkey
+    nameZh: "\u9A74"
+    biome: Farm Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Donkey.prefab
+    prefab: {fileID: 6885037742315929921, guid: 95830a8fc6a4d094e87ff099fc860a2c, type: 3}
+    albedo: {fileID: 2800000, guid: d076a1e1146af4b438b3aad6d9fe9438, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 2.6
+      - 4.1
+      - 6.8
+      - 0
+      - 0
+    quality: 2
+  - id: Duck
+    nameZh: "\u9E2D"
+    biome: Farm Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Duck.prefab
+    prefab: {fileID: 1039267598931285258, guid: 43cc6b39ab105c04e99ba2140eff7ed5, type: 3}
+    albedo: {fileID: 2800000, guid: 1ab47172d66fb6a4b942074d419dcc7e, type: 3}
+    attributes:
+      values:
+      - 6
+      - 3.8
+      - 1.5
+      - 3.8
+      - 1.5
+      - 5.2
+    quality: 4
+  - id: Hen
+    nameZh: "\u6BCD\u9E21"
+    biome: Farm Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Hen.prefab
+    prefab: {fileID: 2954751660572974432, guid: 25c5e542c164d9543a7d0c4f6247925c, type: 3}
+    albedo: {fileID: 2800000, guid: a2adad2458e8e984eb49957ccc2f7ab7, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 2.6
+      - 1.5
+      - 6
+      - 0.8
+      - 0
+    quality: 1
+  - id: Pig
+    nameZh: "\u732A"
+    biome: Farm Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Pig.prefab
+    prefab: {fileID: 8203140888846916369, guid: d269c189977eab64c9392ff033d6c243, type: 3}
+    albedo: {fileID: 2800000, guid: c60241900b648a3459f0f5ef015ff3cb, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 1.5
+      - 3.8
+      - 6.8
+      - 0
+      - 0.4
+    quality: 2
+  - id: Rooster
+    nameZh: "\u516C\u9E21"
+    biome: Farm Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Rooster.prefab
+    prefab: {fileID: 4700937462799055878, guid: 99025ee31ffe9f1418c8848b84c93e03, type: 3}
+    albedo: {fileID: 2800000, guid: 2b29cc0d3fa5ce94c9de46c7beaf1c67, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 5.2
+      - 2.2
+      - 6
+      - 1.1
+      - 0
+    quality: 2
+  - id: Sheep
+    nameZh: "\u7EF5\u7F8A"
+    biome: Farm Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Farm Vol.1/Prefabs/Sheep.prefab
+    prefab: {fileID: 3421489943700430472, guid: 810613ab32f4365459ae46a157f883a5, type: 3}
+    albedo: {fileID: 2800000, guid: a4090f244e38ea94cb1632d7842c77f6, type: 3}
+    attributes:
+      values:
+      - 6
+      - 3.4
+      - 2.6
+      - 6.8
+      - 0
+      - 0
+    quality: 2
+  - id: Crow
+    nameZh: "\u4E4C\u9E26"
+    biome: Forest Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Crow.prefab
+    prefab: {fileID: 3843018394601340397, guid: fa50db19d0dce9b44876d7669360071e, type: 3}
+    albedo: {fileID: 2800000, guid: b3888425d64a19b45ae9c7105e747eed, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 3.8
+      - 2.2
+      - 3.8
+      - 6.4
+      - 0
+    quality: 3
+  - id: Eagle
+    nameZh: "\u9E70"
+    biome: Forest Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Eagle.prefab
+    prefab: {fileID: 6785175425659770006, guid: 57dc38c6d2102b04983d04f2f8e778cf, type: 3}
+    albedo: {fileID: 2800000, guid: d8218e485e7a50547b43f431f2049d37, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 6.8
+      - 4.9
+      - 1.5
+      - 6.8
+      - 0.4
+    quality: 5
+  - id: Fox
+    nameZh: "\u72D0\u72F8"
+    biome: Forest Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Fox.prefab
+    prefab: {fileID: 1937568874778681702, guid: 3b1c696c0930f8345a849b46db7990f7, type: 3}
+    albedo: {fileID: 2800000, guid: 1de1fe1db939ee646b08620e83ec1785, type: 3}
+    attributes:
+      values:
+      - 6
+      - 5.2
+      - 3.4
+      - 6.8
+      - 0
+      - 0
+    quality: 4
+  - id: Hog
+    nameZh: "\u91CE\u732A"
+    biome: Forest Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Hog.prefab
+    prefab: {fileID: 1961173086779630143, guid: 023c0ce81d8bdf5458946ec72db0b403, type: 3}
+    albedo: {fileID: 2800000, guid: 0a7d88b1defdf5c49b1115a1b6712aef, type: 3}
+    attributes:
+      values:
+      - 3
+      - 1.5
+      - 5.6
+      - 6.8
+      - 0
+      - 0.4
+    quality: 2
+  - id: Hornbill
+    nameZh: "\u7280\u9E1F"
+    biome: Forest Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Hornbill.prefab
+    prefab: {fileID: 6366046107768799033, guid: 55dd14251c96e2d48934c529bd31dc23, type: 3}
+    albedo: {fileID: 2800000, guid: f5a51e73740e3994b91f170830001c78, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 5.6
+      - 2.2
+      - 3
+      - 6
+      - 0
+    quality: 4
+  - id: Owl
+    nameZh: "\u732B\u5934\u9E70"
+    biome: Forest Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Owl.prefab
+    prefab: {fileID: 6357205822765265662, guid: 3cacf8ac36a03d64ba8679e75560e395, type: 3}
+    albedo: {fileID: 2800000, guid: ea9b5d9ba61014d47acd66e8f0c80e26, type: 3}
+    attributes:
+      values:
+      - 5.6
+      - 5.2
+      - 2.6
+      - 2.2
+      - 6.4
+      - 0
+    quality: 4
+  - id: Raccoon
+    nameZh: "\u6D63\u718A"
+    biome: Forest Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Raccoon.prefab
+    prefab: {fileID: 8516068087605710294, guid: 1509ee1f4d01f834383f795748d29108, type: 3}
+    albedo: {fileID: 2800000, guid: ebddc5ec32ca9e94f880bef86f94200c, type: 3}
+    attributes:
+      values:
+      - 6
+      - 3
+      - 2.6
+      - 6.4
+      - 0
+      - 0.8
+    quality: 2
+  - id: Snake
+    nameZh: "\u86C7"
+    biome: Forest Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Snake.prefab
+    prefab: {fileID: 1888667476790325475, guid: 7f4da5bb08f0f6f479ae04f82e4040c4, type: 3}
+    albedo: {fileID: 2800000, guid: 94f2f6125139bf542974b84d5a9d98ab, type: 3}
+    attributes:
+      values:
+      - 3
+      - 5.2
+      - 4.1
+      - 6
+      - 0
+      - 0.4
+    quality: 2
+  - id: Wolf
+    nameZh: "\u72FC"
+    biome: Forest Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Forest Vol.1/Prefabs/Wolf.prefab
+    prefab: {fileID: 8990534474562505776, guid: 458aa5a99a21f714ba7e1230b5fc7fec, type: 3}
+    albedo: {fileID: 2800000, guid: 6f6f17d261e6dd047a420efdc78f2b39, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 5.2
+      - 5.2
+      - 6.8
+      - 0
+      - 0
+    quality: 4
+  - id: Cat
+    nameZh: "\u732B"
+    biome: Pets Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Cat.prefab
+    prefab: {fileID: 9034959398012970343, guid: 27e82c8a2f2dc474a8d10d84ae09e664, type: 3}
+    albedo: {fileID: 2800000, guid: 014a9a76ac71946488b31e350777bb0b, type: 3}
+    attributes:
+      values:
+      - 6.8
+      - 6
+      - 3
+      - 6.8
+      - 0
+      - 0
+    quality: 5
+  - id: Dog
+    nameZh: "\u72D7"
+    biome: Pets Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Dog.prefab
+    prefab: {fileID: 3024456958393611686, guid: 8d863aa0b58a54345a3b739c9e0954cf, type: 3}
+    albedo: {fileID: 2800000, guid: 2da50d2fe698419428dbea1cfd7d42db, type: 3}
+    attributes:
+      values:
+      - 6.4
+      - 3.8
+      - 4.1
+      - 6.8
+      - 0
+      - 0.4
+    quality: 4
+  - id: Dove
+    nameZh: "\u9E3D"
+    biome: Pets Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Dove.prefab
+    prefab: {fileID: 4267407802579095993, guid: 810ac474263433e47bd7533267a256d5, type: 3}
+    albedo: {fileID: 2800000, guid: 039842b6257470e43aa3e7a866bd5a2d, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 6
+      - 1.5
+      - 3.8
+      - 6.4
+      - 0
+    quality: 5
+  - id: Goldfish
+    nameZh: "\u91D1\u9C7C"
+    biome: Pets Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Goldfish.prefab
+    prefab: {fileID: 8561545608390268208, guid: 9dca3db7ef2697244afa1a2fa4b684c6, type: 3}
+    albedo: {fileID: 2800000, guid: 7b032e238a3cb0a48b0a403285b68f78, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 5.2
+      - 0.8
+      - 0
+      - 0
+      - 5.6
+    quality: 1
+  - id: Mouse
+    nameZh: "\u8001\u9F20"
+    biome: Pets Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Mouse.prefab
+    prefab: {fileID: 7517828436016504824, guid: b78cbd54c6fc6404eac3c4919de1ad38, type: 3}
+    albedo: {fileID: 2800000, guid: bfcdd9cf5a6ef0b4a89c86dabce93a0d, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 2.2
+      - 1.1
+      - 6.4
+      - 0
+      - 0
+    quality: 1
+  - id: Parrot
+    nameZh: "\u9E66\u9E49"
+    biome: Pets Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Parrot.prefab
+    prefab: {fileID: 6114484055365180823, guid: b36fce94519368e448b068fd7447702a, type: 3}
+    albedo: {fileID: 2800000, guid: d4bfa82023b88ce4cab6bbc2646778c5, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 5.6
+      - 1.9
+      - 4.5
+      - 5.6
+      - 0
+    quality: 5
+  - id: Pigeon
+    nameZh: "\u9E3D\u5B50"
+    biome: Pets Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Pigeon.prefab
+    prefab: {fileID: 230533046513178654, guid: bcfec05f2f2a33246a92bb0b9547bb6f, type: 3}
+    albedo: {fileID: 2800000, guid: 9576c7b5077f2ba4a8ecb74bd20a2f85, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 4.5
+      - 1.5
+      - 5.2
+      - 6
+      - 0
+    quality: 4
+  - id: Rabbit
+    nameZh: "\u5154\u5B50"
+    biome: Pets Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Rabbit.prefab
+    prefab: {fileID: 7100625709073867658, guid: 50bf0d89f095438448e61792c16f8bef, type: 3}
+    albedo: {fileID: 2800000, guid: 4f7115dfb11cdb54d9ec17aa8ac6a01b, type: 3}
+    attributes:
+      values:
+      - 6.8
+      - 4.5
+      - 1.5
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Tortoise
+    nameZh: "\u9646\u9F9F"
+    biome: Pets Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Pets Vol.1/Prefabs/Tortoise.prefab
+    prefab: {fileID: 2218649907829803684, guid: a6002dee3229d954384f4b1de9a0901d, type: 3}
+    albedo: {fileID: 2800000, guid: 4aaad1a266a57ed4ba0f76bbd60ae0d8, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 3
+      - 3.4
+      - 6.4
+      - 0
+      - 1.1
+    quality: 2
+  - id: Cheetah
+    nameZh: "\u730E\u8C79"
+    biome: Safari Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Cheetah.prefab
+    prefab: {fileID: 1213855973897855317, guid: e57f0172d2a349d4894cfebf5c716d90, type: 3}
+    albedo: {fileID: 2800000, guid: a687375313bb7d14ea3956b900223ef6, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 6.8
+      - 5.6
+      - 6.8
+      - 0
+      - 0
+    quality: 5
+  - id: Elephant
+    nameZh: "\u5927\u8C61"
+    biome: Safari Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Elephant.prefab
+    prefab: {fileID: 6217761584007469072, guid: f2471e07d670c5e4694db663baa1eb2b, type: 3}
+    albedo: {fileID: 2800000, guid: c11bc366015548a47831d0c482ed4090, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 4.9
+      - 6.8
+      - 6.8
+      - 0
+      - 1.1
+    quality: 5
+  - id: Flamingo
+    nameZh: "\u706B\u70C8\u9E1F"
+    biome: Safari Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Flamingo.prefab
+    prefab: {fileID: 993255584750576215, guid: e03b5f376965dcd4d874c221395ac67e, type: 3}
+    albedo: {fileID: 2800000, guid: 90df904dbc4b6be42bb08fd6fbe0e73f, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 6.8
+      - 1.5
+      - 3.4
+      - 5.2
+      - 1.5
+    quality: 5
+  - id: Gazelle
+    nameZh: "\u77AA\u7F9A"
+    biome: Safari Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Gazelle.prefab
+    prefab: {fileID: 3539703013857848133, guid: fda165a3eb541b849866bd8d19cdc43b, type: 3}
+    albedo: {fileID: 2800000, guid: 0e7302f7cf14d2d42a978bbf26439de5, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 6.4
+      - 3
+      - 6.8
+      - 0
+      - 0
+    quality: 4
+  - id: Hippo
+    nameZh: "\u6CB3\u9A6C"
+    biome: Safari Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Hippo.prefab
+    prefab: {fileID: 1189406532759751976, guid: 58e9d2ad4e513a4428985b33759b1c66, type: 3}
+    albedo: {fileID: 2800000, guid: 2c7018c499a9f3c4ea3acd9e29dd2327, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 1.5
+      - 6.8
+      - 5.2
+      - 0
+      - 4.1
+    quality: 4
+  - id: Hyena
+    nameZh: "\u9B23\u72D7"
+    biome: Safari Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Hyena.prefab
+    prefab: {fileID: 7330116631141061526, guid: 632fa387df577a24f83f9b928bf8d865, type: 3}
+    albedo: {fileID: 2800000, guid: 06766a4b7403596419e1e1ddce7cf28f, type: 3}
+    attributes:
+      values:
+      - 2.6
+      - 2.6
+      - 4.9
+      - 6.8
+      - 0
+      - 0
+    quality: 1
+  - id: Ostrich
+    nameZh: "\u9E35\u9E1F"
+    biome: Safari Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Ostrich.prefab
+    prefab: {fileID: 3730839972409758108, guid: d5ef005d6d48d8c49a07b47298ed0362, type: 3}
+    albedo: {fileID: 2800000, guid: efc698fe8057cad41a310a8e86ca9b2c, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 4.5
+      - 4.5
+      - 6.4
+      - 0.8
+      - 0
+    quality: 3
+  - id: Rhino
+    nameZh: "\u7280\u725B"
+    biome: Safari Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Rhino.prefab
+    prefab: {fileID: 7831257564192520707, guid: cad4a361a8b7b7f4c8d0108f65f55717, type: 3}
+    albedo: {fileID: 2800000, guid: 72d14e826da886042be2cedada98c834, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 2.2
+      - 6.8
+      - 6.8
+      - 0
+      - 0.4
+    quality: 3
+  - id: Zebra
+    nameZh: "\u6591\u9A6C"
+    biome: Safari Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.1/Safari Vol.1/Prefabs/Zebra.prefab
+    prefab: {fileID: 8222402977432612592, guid: 1274a7c0f67515a4c8754026faddbbbc, type: 3}
+    albedo: {fileID: 2800000, guid: 4937c1a1dddf352429574c54386ef874, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 5.2
+      - 4.5
+      - 6.8
+      - 0
+      - 0
+    quality: 4
+  - id: Armadillo
+    nameZh: "\u72B0\u72F3"
+    biome: Desert Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/Armadillo.prefab
+    prefab: {fileID: 4851831113721560747, guid: 4ab29f5bad2641049ba324c9a7abe887, type: 3}
+    albedo: {fileID: 2800000, guid: 90813d491affb7245858f454d3f913d0, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 2.2
+      - 2.2
+      - 6.4
+      - 0
+      - 0
+    quality: 1
+  - id: Bighorn
+    nameZh: "\u5927\u89D2\u7F8A"
+    biome: Desert Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/Bighorn.prefab
+    prefab: {fileID: 9072232892779962850, guid: ab399134d3fe54e4caa78c3e713e391b, type: 3}
+    albedo: {fileID: 2800000, guid: 34f5b92c715e36b4d87526507720b792, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 4.9
+      - 4.5
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Camel
+    nameZh: "\u9A86\u9A7C"
+    biome: Desert Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/Camel.prefab
+    prefab: {fileID: 8220965558943611262, guid: 4af8ca94ca13ba547ab05ce364324a73, type: 3}
+    albedo: {fileID: 2800000, guid: 755928f84c396dd47a3e4886021675c2, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 3.8
+      - 5.2
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Coyote
+    nameZh: "\u90CA\u72FC"
+    biome: Desert Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/Coyote.prefab
+    prefab: {fileID: 4213826640733600914, guid: 2a74fc68781f4d24c9bf669049fb3e6b, type: 3}
+    albedo: {fileID: 2800000, guid: 8cfa0e0b8c9caaa429fe7fd8f806d729, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 4.1
+      - 4.5
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: GilaMonster
+    nameZh: "\u5409\u62C9\u6BD2\u8725"
+    biome: Desert Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/GilaMonster.prefab
+    prefab: {fileID: 110577692523612241, guid: d28f37dcf1a0c064e993bfc864ccc62a, type: 3}
+    albedo: {fileID: 2800000, guid: 67717c6ac87ec704d874d0a83fe19e34, type: 3}
+    attributes:
+      values:
+      - 3
+      - 2.2
+      - 3
+      - 6
+      - 0
+      - 0
+    quality: 1
+  - id: GoldenEagle
+    nameZh: "\u91D1\u96D5"
+    biome: Desert Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/GoldenEagle.prefab
+    prefab: {fileID: 4125961108048170553, guid: ff82729d4128a6d43a12cd60862655b2, type: 3}
+    albedo: {fileID: 2800000, guid: 7133155edb57d664681a22202921f7f9, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 6.8
+      - 5.2
+      - 1.5
+      - 6.8
+      - 0
+    quality: 5
+  - id: HornedLizard
+    nameZh: "\u89D2\u8725"
+    biome: Desert Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/HornedLizard.prefab
+    prefab: {fileID: 6155661743543515360, guid: 1e43657c6d17364409d6d33032ab4ee2, type: 3}
+    albedo: {fileID: 2800000, guid: fab091a0ebf545448b6e476432f73cd7, type: 3}
+    attributes:
+      values:
+      - 3.4
+      - 2.2
+      - 1.9
+      - 6.4
+      - 0
+      - 0
+    quality: 1
+  - id: Pronghorn
+    nameZh: "\u53C9\u89D2\u7F9A"
+    biome: Desert Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/Pronghorn.prefab
+    prefab: {fileID: 3245488798191168007, guid: 7206b1a07abc75e4bb67c55435dbe67e, type: 3}
+    albedo: {fileID: 2800000, guid: c79bc4dafd5c1374080f11df7acf02cb, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 6
+      - 3.8
+      - 6.8
+      - 0
+      - 0
+    quality: 4
+  - id: Rattlesnake
+    nameZh: "\u54CD\u5C3E\u86C7"
+    biome: Desert Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Desert Vol.1/Prefabs/Rattlesnake.prefab
+    prefab: {fileID: 3499884436509444148, guid: a905ff9a3a87e4047b9e20c3fb2ab284, type: 3}
+    albedo: {fileID: 2800000, guid: 8f0ce63e36542b544a2514b4adf3e897, type: 3}
+    attributes:
+      values:
+      - 2.6
+      - 4.5
+      - 3.8
+      - 6.4
+      - 0
+      - 0
+    quality: 2
+  - id: Emu
+    nameZh: "\u9E38\u9E4B"
+    biome: Island Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Emu.prefab
+    prefab: {fileID: 1811422524484144141, guid: 87843dd4c2527fc4aab8d9461ce14c7c, type: 3}
+    albedo: {fileID: 2800000, guid: 7f74a60406ae6a7498b4765db40ca9d1, type: 3}
+    attributes:
+      values:
+      - 3.4
+      - 3.8
+      - 4.1
+      - 6.4
+      - 0
+      - 0
+    quality: 2
+  - id: Kangaroo
+    nameZh: "\u888B\u9F20"
+    biome: Island Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Kangaroo.prefab
+    prefab: {fileID: 1596105782269738635, guid: 957e3954319f9ee48a7de6c945f1b38d, type: 3}
+    albedo: {fileID: 2800000, guid: db51dbec545efc84b8b064d4c82002ee, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 4.5
+      - 4.9
+      - 6.8
+      - 0
+      - 0
+    quality: 4
+  - id: Koala
+    nameZh: "\u8003\u62C9"
+    biome: Island Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Koala.prefab
+    prefab: {fileID: 97118644036229688, guid: 5c930260c23074540b1957aa31d7b0d7, type: 3}
+    albedo: {fileID: 2800000, guid: 65587e884d34de64d9646dd8c0f2d11f, type: 3}
+    attributes:
+      values:
+      - 6.8
+      - 3.8
+      - 1.9
+      - 6
+      - 0.4
+      - 0
+    quality: 3
+  - id: Kookaburra
+    nameZh: "\u7B11\u7FE0\u9E1F"
+    biome: Island Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Kookaburra.prefab
+    prefab: {fileID: 214086069065316811, guid: b704a721d36c4cd42b36b4f0e1fd59c7, type: 3}
+    albedo: {fileID: 2800000, guid: 8ef615244378dbf439a0248fd1b31e15, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 4.9
+      - 1.9
+      - 3
+      - 6
+      - 0
+    quality: 4
+  - id: Platypus
+    nameZh: "\u9E2D\u5634\u517D"
+    biome: Island Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Platypus.prefab
+    prefab: {fileID: 892682902299510695, guid: 4911c34fcad66eb42aaf488f17ca646e, type: 3}
+    albedo: {fileID: 2800000, guid: 58cdf964d5f56534593a5143cb39b8af, type: 3}
+    attributes:
+      values:
+      - 6
+      - 3
+      - 1.5
+      - 4.9
+      - 0
+      - 4.9
+    quality: 3
+  - id: Possum
+    nameZh: "\u8D1F\u9F20"
+    biome: Island Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Possum.prefab
+    prefab: {fileID: 6293169008607423799, guid: ee6ec65afbb2ef04f96b9118726ade84, type: 3}
+    albedo: {fileID: 2800000, guid: 7c182360378e4a6448efd8adaf33b2aa, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 2.2
+      - 1.5
+      - 6
+      - 0
+      - 0
+    quality: 1
+  - id: Quokka
+    nameZh: "\u77ED\u5C3E\u77EE\u888B\u9F20"
+    biome: Island Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Quokka.prefab
+    prefab: {fileID: 3980794187946851526, guid: 4c97bf239e416a449a263fa82149a5e3, type: 3}
+    albedo: {fileID: 2800000, guid: f5c5030f406cffb46a74a7cbbe372edb, type: 3}
+    attributes:
+      values:
+      - 6.8
+      - 3.8
+      - 1.5
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: TasmanianDevil
+    nameZh: "\u888B\u737E"
+    biome: Island Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/TasmanianDevil.prefab
+    prefab: {fileID: 7820421060158488543, guid: a2ba5d151f049ab4d82ec0589e8328c8, type: 3}
+    albedo: {fileID: 2800000, guid: f81950808358bc94aa6e97fbc7251ad4, type: 3}
+    attributes:
+      values:
+      - 3
+      - 2.2
+      - 4.5
+      - 6.8
+      - 0
+      - 0
+    quality: 1
+  - id: Wombat
+    nameZh: "\u888B\u718A"
+    biome: Island Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Island Vol.1/Prefabs/Wombat.prefab
+    prefab: {fileID: 8392415245536797721, guid: 20e980f313ef42748b739a3e02a7ac1b, type: 3}
+    albedo: {fileID: 2800000, guid: dfa8908cbbf6e7a4da0e0c3b440ef9cc, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 2.2
+      - 3.8
+      - 6.8
+      - 0
+      - 0
+    quality: 2
+  - id: Bat
+    nameZh: "\u8759\u8760"
+    biome: Jungle Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Bat.prefab
+    prefab: {fileID: 1922677414935223112, guid: 408c31daf2a76244b8464ea5de395b3a, type: 3}
+    albedo: {fileID: 2800000, guid: 0eb40006f6fd1e44e83e3da2bfd82963, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 3
+      - 1.5
+      - 2.2
+      - 6.8
+      - 0
+    quality: 2
+  - id: Cobra
+    nameZh: "\u773C\u955C\u86C7"
+    biome: Jungle Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Cobra.prefab
+    prefab: {fileID: 2091394782551635440, guid: bc5f615422cd03b4ab3ef210af4156cc, type: 3}
+    albedo: {fileID: 2800000, guid: a87c4f05ceadba94895ddb0190e2d6e5, type: 3}
+    attributes:
+      values:
+      - 2.2
+      - 5.6
+      - 4.5
+      - 6
+      - 0
+      - 0.4
+    quality: 2
+  - id: Gorilla
+    nameZh: "\u5927\u7329\u7329"
+    biome: Jungle Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Gorilla.prefab
+    prefab: {fileID: 2715207877617477063, guid: 50c728fee5bf1264da933c0bd9880528, type: 3}
+    albedo: {fileID: 2800000, guid: c14419739e456de468de29e532bcae5c, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 3
+      - 6.4
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Panda
+    nameZh: "\u718A\u732B"
+    biome: Jungle Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Panda.prefab
+    prefab: {fileID: 7680485587966895680, guid: a3fb6d863010ebe42888cae910d84f0d, type: 3}
+    albedo: {fileID: 2800000, guid: e51f9f9b8bb47934d837a0c043ddeacf, type: 3}
+    attributes:
+      values:
+      - 6.8
+      - 3
+      - 5.2
+      - 6.4
+      - 0
+      - 0
+    quality: 4
+  - id: Peacock
+    nameZh: "\u5B54\u96C0"
+    biome: Jungle Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Peacock.prefab
+    prefab: {fileID: 3379648028002073259, guid: 227d2d1c7406e364cba1433471a7ace4, type: 3}
+    albedo: {fileID: 2800000, guid: add37d1b9274b5245b51e2abe8b5c803, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 6.8
+      - 2.2
+      - 5.6
+      - 2.2
+      - 0
+    quality: 4
+  - id: RedPanda
+    nameZh: "\u5C0F\u718A\u732B"
+    biome: Jungle Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/RedPanda.prefab
+    prefab: {fileID: 3745761582700786767, guid: 6f0f806ef47ccd64cb971a5f2ce04575, type: 3}
+    albedo: {fileID: 2800000, guid: 51f1d207c75d0d14f92fe1982c8f8795, type: 3}
+    attributes:
+      values:
+      - 6.8
+      - 4.5
+      - 1.9
+      - 5.6
+      - 0.4
+      - 0
+    quality: 3
+  - id: Sloth
+    nameZh: "\u6811\u61D2"
+    biome: Jungle Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Sloth.prefab
+    prefab: {fileID: 406185506807254689, guid: 3503c41695e183949927d1f49511ab39, type: 3}
+    albedo: {fileID: 2800000, guid: 9ea4c2462fade194f92bf5f282d3ecd2, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 2.2
+      - 1.5
+      - 5.2
+      - 0
+      - 0
+    quality: 1
+  - id: Tapir
+    nameZh: "\u8C98"
+    biome: Jungle Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Tapir.prefab
+    prefab: {fileID: 5753944591622201171, guid: bbfa7e7a4521b374f9c53deeff812ea1, type: 3}
+    albedo: {fileID: 2800000, guid: 2067bd8e74145fa4d9b5dcfee092e2ea, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 3
+      - 4.5
+      - 6
+      - 0
+      - 2.2
+    quality: 3
+  - id: Tiger
+    nameZh: "\u8001\u864E"
+    biome: Jungle Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Jungle Vol.1/Prefabs/Tiger.prefab
+    prefab: {fileID: 8674180621920991270, guid: fe342ffcd26528e40ac1466c1a886491, type: 3}
+    albedo: {fileID: 2800000, guid: 11b8f415ed3e694499b9bfb0212a374e, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 6.4
+      - 6.4
+      - 6.8
+      - 0
+      - 0.8
+    quality: 5
+  - id: Arowana
+    nameZh: "\u9F99\u9C7C"
+    biome: River Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Arowana.prefab
+    prefab: {fileID: 6900000548406021140, guid: f1019a8c3ba688a40a80350608a11919, type: 3}
+    albedo: {fileID: 2800000, guid: 1cf32654d7498b84fb5ed8b49c3452c1, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 6
+      - 2.6
+      - 0
+      - 0
+      - 5.6
+    quality: 2
+  - id: Beaver
+    nameZh: "\u6CB3\u72F8"
+    biome: River Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Beaver.prefab
+    prefab: {fileID: 2045597489105736366, guid: e62f68f2b41aceb4f918b4e1886f4d6f, type: 3}
+    albedo: {fileID: 2800000, guid: d826dde8c67b78944b2a0dcbfae0f400, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 2.6
+      - 3.4
+      - 5.2
+      - 0
+      - 3.8
+    quality: 3
+  - id: Carp
+    nameZh: "\u9CA4\u9C7C"
+    biome: River Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Carp.prefab
+    prefab: {fileID: 7821602919009003814, guid: 29c8e8b72d6b997439fc87d40dd209a6, type: 3}
+    albedo: {fileID: 2800000, guid: dd4b61f95c215a643aa5c3b101369dd1, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 3.8
+      - 1.9
+      - 0
+      - 0
+      - 5.6
+    quality: 1
+  - id: Crocodile
+    nameZh: "\u9CC4\u9C7C"
+    biome: River Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Crocodile.prefab
+    prefab: {fileID: 5366789511436771317, guid: d011fdcf78cddca4087eb3cbfcfe3ee4, type: 3}
+    albedo: {fileID: 2800000, guid: 89085e3d36734744db734ade917a9336, type: 3}
+    attributes:
+      values:
+      - 2.2
+      - 3.8
+      - 6.4
+      - 5.2
+      - 0
+      - 4.9
+    quality: 5
+  - id: Frog
+    nameZh: "\u9752\u86D9"
+    biome: River Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Frog.prefab
+    prefab: {fileID: 8213333107304296638, guid: f2d37b34e3e70a545afb6ca990777dd6, type: 3}
+    albedo: {fileID: 2800000, guid: c7a57b74f42e13f4c828bc494bbde447, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 2.2
+      - 1.1
+      - 4.9
+      - 0
+      - 4.9
+    quality: 2
+  - id: Kingfisher
+    nameZh: "\u7FE0\u9E1F"
+    biome: River Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Kingfisher.prefab
+    prefab: {fileID: 8658232516392933690, guid: abccdd54d4c46a14b81c058539a0f6c8, type: 3}
+    albedo: {fileID: 2800000, guid: ecd26ce9856e6d54f8f0adfee4074929, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 5.6
+      - 1.1
+      - 2.2
+      - 6
+      - 1.9
+    quality: 4
+  - id: Manatee
+    nameZh: "\u6D77\u725B"
+    biome: River Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Manatee.prefab
+    prefab: {fileID: 2831476972568903858, guid: 21e1df036e19e0d4bbef4cd729d9c210, type: 3}
+    albedo: {fileID: 2800000, guid: 4a35de1aedeee0d45a05f56ebf1fad1f, type: 3}
+    attributes:
+      values:
+      - 5.6
+      - 3
+      - 4.5
+      - 0.4
+      - 0
+      - 6.8
+    quality: 3
+  - id: SnappingTurtle
+    nameZh: "\u9CC4\u9F9F"
+    biome: River Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/SnappingTurtle.prefab
+    prefab: {fileID: 6268077738300708261, guid: 11e2575ed1c7ae44a875994f4f6f2ede, type: 3}
+    albedo: {fileID: 2800000, guid: 519b505343f8edc4689f6daf6de0f7c6, type: 3}
+    attributes:
+      values:
+      - 3
+      - 2.2
+      - 4.1
+      - 3.8
+      - 0
+      - 4.9
+    quality: 2
+  - id: Swan
+    nameZh: "\u5929\u9E45"
+    biome: River Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/River Vol.1/Prefabs/Swan.prefab
+    prefab: {fileID: 8699447605754978746, guid: ff8769824a837fb44b2d8b3dd57ea288, type: 3}
+    albedo: {fileID: 2800000, guid: e6a7047911ff45e449c3ca12e7da8488, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 6.8
+      - 2.2
+      - 2.6
+      - 4.9
+      - 4.5
+    quality: 5
+  - id: Clownfish
+    nameZh: "\u5C0F\u4E11\u9C7C"
+    biome: Sea Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Clownfish.prefab
+    prefab: {fileID: 8729310730972306052, guid: ac025b10ea6ba084583ce269e3462202, type: 3}
+    albedo: {fileID: 2800000, guid: 5a8d29e969def894db60337c4f7bc75f, type: 3}
+    attributes:
+      values:
+      - 6
+      - 4.1
+      - 0.8
+      - 0
+      - 0
+      - 6.8
+    quality: 2
+  - id: Crab
+    nameZh: "\u87F9"
+    biome: Sea Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Crab.prefab
+    prefab: {fileID: 4590738137935221019, guid: 27d6a72fdc9f82a43bf4ba0a4c1a73ba, type: 3}
+    albedo: {fileID: 2800000, guid: 80d080735c733f843aeaa90a485e07d5, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 2.2
+      - 2.2
+      - 3
+      - 0
+      - 6
+    quality: 1
+  - id: Dolphin
+    nameZh: "\u6D77\u8C5A"
+    biome: Sea Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Dolphin.prefab
+    prefab: {fileID: 3891131473314188612, guid: 1b7b6463f4ce49d48b51d8b787e09980, type: 3}
+    albedo: {fileID: 2800000, guid: d5c2c2a6ac9a6a045a5ad08abe82f89c, type: 3}
+    attributes:
+      values:
+      - 6.4
+      - 6
+      - 4.9
+      - 0
+      - 0.4
+      - 6.8
+    quality: 5
+  - id: Lobster
+    nameZh: "\u9F99\u867E"
+    biome: Sea Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Lobster.prefab
+    prefab: {fileID: 8306467273553301045, guid: 20b27f90667930e41858e44166544d32, type: 3}
+    albedo: {fileID: 2800000, guid: 28d6cfa7c58ba084dbbf9e1f79267011, type: 3}
+    attributes:
+      values:
+      - 3
+      - 2.6
+      - 2.6
+      - 0.8
+      - 0
+      - 6.8
+    quality: 1
+  - id: Orca
+    nameZh: "\u864E\u9CB8"
+    biome: Sea Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Orca.prefab
+    prefab: {fileID: 4712916902302414598, guid: 5ed02cd5a4b54e943bd426dabbb920b6, type: 3}
+    albedo: {fileID: 2800000, guid: 2f1b9c47317c3d14d9d2887242eae763, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 6
+      - 6.8
+      - 0
+      - 0
+      - 6.8
+    quality: 5
+  - id: Pelican
+    nameZh: "\u9E48\u9E55"
+    biome: Sea Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Pelican.prefab
+    prefab: {fileID: 6306776262558165127, guid: 41fbcb3b00b257e46a2402b8cef5fdbb, type: 3}
+    albedo: {fileID: 2800000, guid: 934cc0bc59519604e92537a887644b73, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 3.8
+      - 2.2
+      - 1.9
+      - 5.6
+      - 3.8
+    quality: 4
+  - id: SeaHorse
+    nameZh: "\u6D77\u9A6C"
+    biome: Sea Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/SeaHorse.prefab
+    prefab: {fileID: 2520383153318291814, guid: fdc81c441be24ec4bad54f3d2ba466d9, type: 3}
+    albedo: {fileID: 2800000, guid: b6202b335c93ca342bca637d1aed546d, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 6
+      - 0.8
+      - 0
+      - 0
+      - 6.8
+    quality: 2
+  - id: SeaOtter
+    nameZh: "\u6D77\u736D"
+    biome: Sea Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/SeaOtter.prefab
+    prefab: {fileID: 3135194511391884238, guid: f8fb47cc754f19041838af3d6becc70c, type: 3}
+    albedo: {fileID: 2800000, guid: f279f727bbc4891499e4d6defabed595, type: 3}
+    attributes:
+      values:
+      - 6.8
+      - 4.1
+      - 2.2
+      - 1.1
+      - 0
+      - 6.8
+    quality: 4
+  - id: Squid
+    nameZh: "\u9C7F\u9C7C"
+    biome: Sea Vol.1
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.2/Sea Vol.1/Prefabs/Squid.prefab
+    prefab: {fileID: 8343560253592492834, guid: 38844ef9b5b2c4740aa901572445add5, type: 3}
+    albedo: {fileID: 2800000, guid: f6c284653ad054146ae721946c9da644, type: 3}
+    attributes:
+      values:
+      - 3.4
+      - 4.5
+      - 3
+      - 0
+      - 0
+      - 6.8
+    quality: 2
+  - id: Beluga
+    nameZh: "\u767D\u9CB8"
+    biome: Arctic Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Beluga.prefab
+    prefab: {fileID: 2685265216871948239, guid: 2384b34a16243ac488bfe50f6b0d12d1, type: 3}
+    albedo: {fileID: 2800000, guid: 0df953968b1444e4c964f404d790177a, type: 3}
+    attributes:
+      values:
+      - 6
+      - 5.6
+      - 4.5
+      - 0
+      - 0
+      - 6.8
+    quality: 5
+  - id: Cougar
+    nameZh: "\u7F8E\u6D32\u72EE"
+    biome: Arctic Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Cougar.prefab
+    prefab: {fileID: 2413019508166029078, guid: f12f680d1fc3f43438fad8adf4ab9362, type: 3}
+    albedo: {fileID: 2800000, guid: 73a58f479740ccd4b8dcb3b3517de5c1, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 6
+      - 6
+      - 6.8
+      - 0
+      - 0
+    quality: 5
+  - id: Hare
+    nameZh: "\u91CE\u5154"
+    biome: Arctic Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Hare.prefab
+    prefab: {fileID: 3371095979073931769, guid: 47adc4c0261ce674b8cdd59a135bafa7, type: 3}
+    albedo: {fileID: 2800000, guid: 47281a48b32f2074bb10fef759562104, type: 3}
+    attributes:
+      values:
+      - 5.6
+      - 4.5
+      - 1.9
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Husky
+    nameZh: "\u54C8\u58EB\u5947"
+    biome: Arctic Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Husky.prefab
+    prefab: {fileID: 1545027161160177396, guid: ea7f93afc1bf8bd45b583779059df112, type: 3}
+    albedo: {fileID: 2800000, guid: 64c504d61aa05684996f283fb2f1fde5, type: 3}
+    attributes:
+      values:
+      - 6.4
+      - 4.9
+      - 4.9
+      - 6.8
+      - 0
+      - 0
+    quality: 5
+  - id: Lynx
+    nameZh: "\u731E\u7301"
+    biome: Arctic Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Lynx.prefab
+    prefab: {fileID: 2480007198087477912, guid: cd3e4108117721246a1764641059da32, type: 3}
+    albedo: {fileID: 2800000, guid: 5855ad9d5a73e4b46aaf5b7dc0194b89, type: 3}
+    attributes:
+      values:
+      - 5.6
+      - 5.6
+      - 4.5
+      - 6.8
+      - 0
+      - 0
+    quality: 5
+  - id: Moose
+    nameZh: "\u9A7C\u9E7F"
+    biome: Arctic Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Moose.prefab
+    prefab: {fileID: 1813924826725896795, guid: 73c189493a833cd47a3507cdad558174, type: 3}
+    albedo: {fileID: 2800000, guid: ef70d30037aed984b84078c66c37376a, type: 3}
+    attributes:
+      values:
+      - 3.4
+      - 4.5
+      - 6.4
+      - 6.8
+      - 0
+      - 0.8
+    quality: 4
+  - id: Narwhal
+    nameZh: "\u72EC\u89D2\u9CB8"
+    biome: Arctic Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Narwhal.prefab
+    prefab: {fileID: 7125339131819475664, guid: f777850d02a0ffd489037906635584c7, type: 3}
+    albedo: {fileID: 2800000, guid: a103236b449362b4fb97849cdd617c0e, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 5.2
+      - 4.9
+      - 0
+      - 0
+      - 6.8
+    quality: 4
+  - id: Puffin
+    nameZh: "\u6D77\u9E66"
+    biome: Arctic Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/Puffin.prefab
+    prefab: {fileID: 7578934891161891791, guid: d3505c2db9bfeb34d9c5a7ce551b4af4, type: 3}
+    albedo: {fileID: 2800000, guid: 6a04c03e3b8f49e40a7daa620d582946, type: 3}
+    attributes:
+      values:
+      - 5.6
+      - 4.9
+      - 1.5
+      - 1.9
+      - 5.6
+      - 5.2
+    quality: 5
+  - id: SnowLeopard
+    nameZh: "\u96EA\u8C79"
+    biome: Arctic Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Arctic Vol.2/Prefabs/SnowLeopard.prefab
+    prefab: {fileID: 8026839137218531464, guid: 6fccf8d92ee0c1e4eadada3221c6a1aa, type: 3}
+    albedo: {fileID: 2800000, guid: 4ac933a188028ed438175b4eb4fa6d33, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 6.4
+      - 6
+      - 6.8
+      - 0
+      - 0
+    quality: 5
+  - id: Alpaca
+    nameZh: "\u7F8A\u9A7C"
+    biome: Farm Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Alpaca.prefab
+    prefab: {fileID: 7414337069889033783, guid: 47c675a875309a846bd41b1ee9e4d96c, type: 3}
+    albedo: {fileID: 2800000, guid: 5e5253a0db280d843be0c00ff9a1123e, type: 3}
+    attributes:
+      values:
+      - 6.4
+      - 4.5
+      - 2.6
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Bull
+    nameZh: "\u516C\u725B"
+    biome: Farm Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Bull.prefab
+    prefab: {fileID: 2892032920011022927, guid: 2184b9af418238d42bed2cb45f193db7, type: 3}
+    albedo: {fileID: 2800000, guid: f8ceeb92ab09ddb41bab1d67a2e49441, type: 3}
+    attributes:
+      values:
+      - 3
+      - 3
+      - 6.4
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Goat
+    nameZh: "\u5C71\u7F8A"
+    biome: Farm Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Goat.prefab
+    prefab: {fileID: 901930778623331058, guid: 8dd33b3f5ab742e4dba39c8c867d6d06, type: 3}
+    albedo: {fileID: 2800000, guid: 737078e136513ba46aca626e505c1d57, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 3.8
+      - 3
+      - 6.8
+      - 0.4
+      - 0
+    quality: 3
+  - id: Goose
+    nameZh: "\u9E45"
+    biome: Farm Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Goose.prefab
+    prefab: {fileID: 3543342411280700370, guid: d027fe0bb8d5dd6448124f62cb0c412c, type: 3}
+    albedo: {fileID: 2800000, guid: 3ec4cba2788b9ce4ea9a6ce5116692ac, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 4.5
+      - 2.6
+      - 4.9
+      - 2.2
+      - 4.5
+    quality: 5
+  - id: Horse
+    nameZh: "\u9A6C"
+    biome: Farm Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Horse.prefab
+    prefab: {fileID: 2922750612923290645, guid: eaa6e171fac77c84dbd4315f78c7cb70, type: 3}
+    albedo: {fileID: 2800000, guid: 737ca650627ea8a41b6813fae597c805, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 6.8
+      - 5.6
+      - 6.8
+      - 0
+      - 0
+    quality: 5
+  - id: Lamb
+    nameZh: "\u7F94\u7F8A"
+    biome: Farm Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Lamb.prefab
+    prefab: {fileID: 7171676513399575820, guid: 49910ffa2d3e9cb45a5c103795af30c5, type: 3}
+    albedo: {fileID: 2800000, guid: 1c7703bc933a11243969f14d8b74897a, type: 3}
+    attributes:
+      values:
+      - 6.8
+      - 3.8
+      - 1.9
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Llama
+    nameZh: "\u5927\u7F8A\u9A7C"
+    biome: Farm Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Llama.prefab
+    prefab: {fileID: 4964366701865572157, guid: 4466e09346e8b4f4299f8b7e0ee99e77, type: 3}
+    albedo: {fileID: 2800000, guid: 8936b159932792141ad781c9213c421f, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 4.9
+      - 3
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Mallard
+    nameZh: "\u7EFF\u5934\u9E2D"
+    biome: Farm Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Mallard.prefab
+    prefab: {fileID: 3065771135429858819, guid: 44e66fa05384d734ba453100e3d7ad09, type: 3}
+    albedo: {fileID: 2800000, guid: 212f9160527b56e48b1a6c841667dc7d, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 4.5
+      - 1.5
+      - 3.8
+      - 2.2
+      - 4.9
+    quality: 5
+  - id: Turkey
+    nameZh: "\u706B\u9E21"
+    biome: Farm Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Farm Vol.2/Prefabs/Turkey.prefab
+    prefab: {fileID: 4606996199037037797, guid: da471f7c67588b842aca6627a9731583, type: 3}
+    albedo: {fileID: 2800000, guid: 8c23e55a5b1abfc4ea57e7bf7829dadb, type: 3}
+    attributes:
+      values:
+      - 3.4
+      - 3.8
+      - 3
+      - 6.4
+      - 0.8
+      - 0
+    quality: 2
+  - id: Badger
+    nameZh: "\u737E"
+    biome: Forest Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Badger.prefab
+    prefab: {fileID: 3247879398951093470, guid: 4618e7b42c3e4ca4da16a8bd3b5cbc42, type: 3}
+    albedo: {fileID: 2800000, guid: 65e8e1f4a588acb44bbb77991279b3fb, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 2.6
+      - 3.8
+      - 6.8
+      - 0
+      - 0
+    quality: 2
+  - id: Bear
+    nameZh: "\u718A"
+    biome: Forest Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Bear.prefab
+    prefab: {fileID: 5972542745036174205, guid: 7829ffac68ffe624cb6f2fdd3f39003d, type: 3}
+    albedo: {fileID: 2800000, guid: 1f3779b189f00d446b406336207b2f40, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 3
+      - 6.8
+      - 6.4
+      - 0
+      - 1.5
+    quality: 4
+  - id: Cardinal
+    nameZh: "\u5317\u7F8E\u7EA2\u96C0"
+    biome: Forest Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Cardinal.prefab
+    prefab: {fileID: 9058244900969117019, guid: f62844cc40ac4d643946e746432c54bf, type: 3}
+    albedo: {fileID: 2800000, guid: 8e222adb7e60c2b4eb0a991d7e838a36, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 5.2
+      - 1.1
+      - 3.8
+      - 6
+      - 0
+    quality: 4
+  - id: Deer
+    nameZh: "\u9E7F"
+    biome: Forest Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Deer.prefab
+    prefab: {fileID: 5865602281011616631, guid: d763aba6b7ded34469a906fce1d9de2f, type: 3}
+    albedo: {fileID: 2800000, guid: 9d1cbdce25f54fc4dbb420448ff47c74, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 6.4
+      - 3.4
+      - 6.8
+      - 0
+      - 0
+    quality: 4
+  - id: Lemur
+    nameZh: "\u72D0\u7334"
+    biome: Forest Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Lemur.prefab
+    prefab: {fileID: 9102181721130023709, guid: 3e984e0e28ed07b42a6b98d9a5d552b6, type: 3}
+    albedo: {fileID: 2800000, guid: 20ffb536853161f4aa314983fb7cce1f, type: 3}
+    attributes:
+      values:
+      - 5.6
+      - 3.8
+      - 1.9
+      - 5.6
+      - 0
+      - 0
+    quality: 1
+  - id: Marten
+    nameZh: "\u8C82"
+    biome: Forest Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Marten.prefab
+    prefab: {fileID: 913907136383586048, guid: 059d05896a1576f4fbd7fcc089b3d5f4, type: 3}
+    albedo: {fileID: 2800000, guid: 2f8a28c38fa9b2448bf2929f7926fca3, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 4.1
+      - 2.2
+      - 6
+      - 0
+      - 0
+    quality: 2
+  - id: Mole
+    nameZh: "\u9F39\u9F20"
+    biome: Forest Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Mole.prefab
+    prefab: {fileID: 2295884371696239646, guid: 90472dc0055a331428223e7e6bd87b54, type: 3}
+    albedo: {fileID: 2800000, guid: 93dc4616a8cca1449a240a72a240fb75, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 1.5
+      - 1.5
+      - 6.4
+      - 0
+      - 0
+    quality: 1
+  - id: Skunk
+    nameZh: "\u81ED\u9F2C"
+    biome: Forest Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Skunk.prefab
+    prefab: {fileID: 4686895895230165187, guid: 773bf101e1b507f41a53a50bbaaf1c33, type: 3}
+    albedo: {fileID: 2800000, guid: 6d5b745ab5c5d6a4d82f6fc759e9d8e7, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 2.2
+      - 2.6
+      - 6.4
+      - 0
+      - 0
+    quality: 1
+  - id: Toucan
+    nameZh: "\u5DE8\u5634\u9E1F"
+    biome: Forest Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Forest Vol.2/Prefabs/Toucan.prefab
+    prefab: {fileID: 2373023106222213747, guid: 4cc5672efccdb35428016abe9ad932bc, type: 3}
+    albedo: {fileID: 2800000, guid: 8d62a4cad06a4024ba872c23337965b4, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 5.2
+      - 1.9
+      - 3
+      - 6
+      - 0
+    quality: 4
+  - id: Chameleon
+    nameZh: "\u53D8\u8272\u9F99"
+    biome: Pets Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Chameleon.prefab
+    prefab: {fileID: 1898836562929606481, guid: 2b119807475ab1842b8cb1d9e86bc8bc, type: 3}
+    albedo: {fileID: 2800000, guid: ab24b313853617d47950c3576e96058c, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 4.1
+      - 1.5
+      - 5.2
+      - 0
+      - 0
+    quality: 1
+  - id: Chipmunk
+    nameZh: "\u82B1\u6817\u9F20"
+    biome: Pets Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Chipmunk.prefab
+    prefab: {fileID: 982248843230666183, guid: 34dfb07bcecd95c44a58af3d2921f939, type: 3}
+    albedo: {fileID: 2800000, guid: d993292132500df459642888c485542b, type: 3}
+    attributes:
+      values:
+      - 6.4
+      - 3
+      - 1.1
+      - 6.8
+      - 0
+      - 0
+    quality: 2
+  - id: Ferret
+    nameZh: "\u96EA\u8C82"
+    biome: Pets Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Ferret.prefab
+    prefab: {fileID: 3861233508508191946, guid: 5fd8ff3b857ce024cb4c6aaa7d4e8a67, type: 3}
+    albedo: {fileID: 2800000, guid: ffdc66a1ae0092a4691804f011f461d8, type: 3}
+    attributes:
+      values:
+      - 5.6
+      - 3.8
+      - 2.2
+      - 6.4
+      - 0
+      - 0
+    quality: 2
+  - id: Hamster
+    nameZh: "\u4ED3\u9F20"
+    biome: Pets Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Hamster.prefab
+    prefab: {fileID: 1837505376661180111, guid: 64805f52a03305d47aeb28b08c3d513f, type: 3}
+    albedo: {fileID: 2800000, guid: dbd712824f9df664384e47d893f0ed17, type: 3}
+    attributes:
+      values:
+      - 6.8
+      - 2.2
+      - 0.8
+      - 6.4
+      - 0
+      - 0
+    quality: 1
+  - id: Hedgehog
+    nameZh: "\u523A\u732C"
+    biome: Pets Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Hedgehog.prefab
+    prefab: {fileID: 5616746754433748276, guid: 44204abb17f25d24fa71eb8773a91e59, type: 3}
+    albedo: {fileID: 2800000, guid: e2e4c81911b275c43ba90fa43e1b082f, type: 3}
+    attributes:
+      values:
+      - 6
+      - 2.2
+      - 1.9
+      - 6.8
+      - 0
+      - 0
+    quality: 1
+  - id: Iguana
+    nameZh: "\u9B23\u8725"
+    biome: Pets Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Iguana.prefab
+    prefab: {fileID: 250898354603189472, guid: ddc78808cb509264793565dec66c7305, type: 3}
+    albedo: {fileID: 2800000, guid: 206a2c78b96921542a939aa09603e0a9, type: 3}
+    attributes:
+      values:
+      - 3.4
+      - 3.4
+      - 2.6
+      - 5.6
+      - 0
+      - 0
+    quality: 1
+  - id: Monkey
+    nameZh: "\u7334\u5B50"
+    biome: Pets Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Monkey.prefab
+    prefab: {fileID: 7044335330811799584, guid: 288574ffd40018946aee0c371c96df0f, type: 3}
+    albedo: {fileID: 2800000, guid: a9018067094bd9644bf30248b66908b2, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 4.1
+      - 3.8
+      - 6
+      - 0
+      - 0
+    quality: 3
+  - id: Python
+    nameZh: "\u87D2\u86C7"
+    biome: Pets Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Python.prefab
+    prefab: {fileID: 6076714589893633976, guid: a67a97fc8a1da9c43a895558d717b52a, type: 3}
+    albedo: {fileID: 2800000, guid: a01067c64dc723a40a7d40290a812f2d, type: 3}
+    attributes:
+      values:
+      - 2.6
+      - 4.9
+      - 4.9
+      - 5.6
+      - 0
+      - 0.4
+    quality: 2
+  - id: Squirrel
+    nameZh: "\u677E\u9F20"
+    biome: Pets Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Pets Vol.2/Prefabs/Squirrel.prefab
+    prefab: {fileID: 5605130787409313927, guid: 82ba3935ae1485347975241f7733cd83, type: 3}
+    albedo: {fileID: 2800000, guid: a37e33787e34a2f4f80ebe6bb275f9f8, type: 3}
+    attributes:
+      values:
+      - 6.4
+      - 3.8
+      - 1.1
+      - 6.8
+      - 0.4
+      - 0
+    quality: 2
+  - id: Antelope
+    nameZh: "\u7F9A\u7F8A"
+    biome: Safari Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Antelope.prefab
+    prefab: {fileID: 1899495364186954039, guid: f73a163c6f565b648810972a8dc81d23, type: 3}
+    albedo: {fileID: 2800000, guid: d5cb75881d7dbf042af1344ef2f9eb4e, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 6.4
+      - 3.4
+      - 6.8
+      - 0
+      - 0
+    quality: 4
+  - id: Baboon
+    nameZh: "\u72D2\u72D2"
+    biome: Safari Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Baboon.prefab
+    prefab: {fileID: 2407614581996747741, guid: 89c9d143c248e4f448f9dd872d1b858c, type: 3}
+    albedo: {fileID: 2800000, guid: ba73123537a5a6840b175a0e6724f8d2, type: 3}
+    attributes:
+      values:
+      - 3.4
+      - 3
+      - 4.5
+      - 6.4
+      - 0
+      - 0
+    quality: 2
+  - id: Bison
+    nameZh: "\u91CE\u725B"
+    biome: Safari Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Bison.prefab
+    prefab: {fileID: 2556433926257254353, guid: ea0d41b7132eb08428d7c1eb9a2924e4, type: 3}
+    albedo: {fileID: 2800000, guid: c222730ac31ca8449b20b2df223232cf, type: 3}
+    attributes:
+      values:
+      - 3.4
+      - 3.4
+      - 6.8
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Giraffe
+    nameZh: "\u957F\u9888\u9E7F"
+    biome: Safari Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Giraffe.prefab
+    prefab: {fileID: 7740916825627611561, guid: 64413c53130aeab448c3c45dae8aba7c, type: 3}
+    albedo: {fileID: 2800000, guid: 4a94601d2775b264b841f093d51b3a9e, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 6.8
+      - 4.9
+      - 6.8
+      - 0
+      - 0
+    quality: 5
+  - id: Jackal
+    nameZh: "\u80E1\u72FC"
+    biome: Safari Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Jackal.prefab
+    prefab: {fileID: 1915102322543170904, guid: fa758172cbafe5a468020a15482e2a35, type: 3}
+    albedo: {fileID: 2800000, guid: f4b47ba7c98570a41a63bd15952f447b, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 4.5
+      - 4.1
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Lion
+    nameZh: "\u72EE\u5B50"
+    biome: Safari Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Lion.prefab
+    prefab: {fileID: 2166611010817122588, guid: 61587c751b4133f4089d9a2acf544dc2, type: 3}
+    albedo: {fileID: 2800000, guid: 33e4cfb7108c9d348b33db25b61fe275, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 6.8
+      - 6.8
+      - 6.8
+      - 0
+      - 0
+    quality: 5
+  - id: Lioness
+    nameZh: "\u6BCD\u72EE"
+    biome: Safari Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Lioness.prefab
+    prefab: {fileID: 3709934393444960283, guid: e190cfd481b44754290304765b5f0ecd, type: 3}
+    albedo: {fileID: 2800000, guid: 9df8eb48034e59b4e9e5ad09857fe826, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 6.4
+      - 6
+      - 6.8
+      - 0
+      - 0
+    quality: 5
+  - id: Serval
+    nameZh: "\u85AE\u732B"
+    biome: Safari Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Serval.prefab
+    prefab: {fileID: 2466203625308957777, guid: 367e7493d62c4024a97850b5bd80591e, type: 3}
+    albedo: {fileID: 2800000, guid: d8e50ed97f9cfef4b905a8d75bd41792, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 6
+      - 4.1
+      - 6.8
+      - 0
+      - 0
+    quality: 4
+  - id: Wildebeest
+    nameZh: "\u89D2\u9A6C"
+    biome: Safari Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.3/Safari Vol.2/Prefabs/Wildebeest.prefab
+    prefab: {fileID: 3413481047398873821, guid: 3a48ff1fb8392ce40b149a85b06fa0cf, type: 3}
+    albedo: {fileID: 2800000, guid: 2c614cd6c3ee75e4fb9fe06c1664219d, type: 3}
+    attributes:
+      values:
+      - 3
+      - 3.8
+      - 5.2
+      - 6.8
+      - 0
+      - 0
+    quality: 2
+  - id: FennecFox
+    nameZh: "\u8033\u5ED3\u72D0"
+    biome: Desert Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/FennecFox.prefab
+    prefab: {fileID: 9124310005571911223, guid: a659ceffcd60a244e92c941ddbfa99e0, type: 3}
+    albedo: {fileID: 2800000, guid: e0e5faee502402442a0632de4c74569e, type: 3}
+    attributes:
+      values:
+      - 6.8
+      - 4.5
+      - 3
+      - 6.8
+      - 0
+      - 0
+    quality: 4
+  - id: Gemsbok
+    nameZh: "\u5251\u7F9A"
+    biome: Desert Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Gemsbok.prefab
+    prefab: {fileID: 1857115009901538959, guid: 5f0f8286dddabc749ba0efaa0b4d631b, type: 3}
+    albedo: {fileID: 2800000, guid: 81c9371d7114b9c46a49236a04df3b80, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 6
+      - 4.1
+      - 6.8
+      - 0
+      - 0
+    quality: 4
+  - id: Jackrabbit
+    nameZh: "\u957F\u8033\u5927\u91CE\u5154"
+    biome: Desert Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Jackrabbit.prefab
+    prefab: {fileID: 8790433966818663216, guid: 8659e8a484ce5734582d84fee51ad51c, type: 3}
+    albedo: {fileID: 2800000, guid: 6f5036e834315644589a41bdcc6a5258, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 4.9
+      - 1.9
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Javelina
+    nameZh: "\u897F\u732F"
+    biome: Desert Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Javelina.prefab
+    prefab: {fileID: 7568240516690889368, guid: ec2da61926ef4144ea99270544cc7725, type: 3}
+    albedo: {fileID: 2800000, guid: d1bec9dec9cb05b42a09d5d0fc166188, type: 3}
+    attributes:
+      values:
+      - 3
+      - 2.2
+      - 4.1
+      - 6.8
+      - 0
+      - 0
+    quality: 1
+  - id: Jerboa
+    nameZh: "\u8DF3\u9F20"
+    biome: Desert Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Jerboa.prefab
+    prefab: {fileID: 6239704211020069301, guid: e455aff1ed0f22b4dbe46607418d3254, type: 3}
+    albedo: {fileID: 2800000, guid: 80fba3fc826ff784788106b48fe059b3, type: 3}
+    attributes:
+      values:
+      - 5.6
+      - 3.4
+      - 0.8
+      - 6.4
+      - 0
+      - 0
+    quality: 1
+  - id: Meerkat
+    nameZh: "\u72D0\u7374"
+    biome: Desert Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Meerkat.prefab
+    prefab: {fileID: 7200279889638642210, guid: 81eb3c5bb6e21be4a80fcbac0293ab81, type: 3}
+    albedo: {fileID: 2800000, guid: df4495c8586522d4d83464eaf4f1483e, type: 3}
+    attributes:
+      values:
+      - 6.4
+      - 4.1
+      - 1.9
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Porcupine
+    nameZh: "\u8C6A\u732A"
+    biome: Desert Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Porcupine.prefab
+    prefab: {fileID: 7483943226793710480, guid: 9ffe2adbc20040c4388abbea6f690d29, type: 3}
+    albedo: {fileID: 2800000, guid: 2f38b5eecdb667548823be7b63830b55, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 2.2
+      - 3.4
+      - 6.4
+      - 0
+      - 0
+    quality: 1
+  - id: Vulture
+    nameZh: "\u79C3\u9E6B"
+    biome: Desert Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Vulture.prefab
+    prefab: {fileID: 4092758156516949209, guid: 7608f55e9d1e49545ac3393bc1a9bcbe, type: 3}
+    albedo: {fileID: 2800000, guid: f3e086e249397d145b5547d3ff4495ef, type: 3}
+    attributes:
+      values:
+      - 1.9
+      - 4.5
+      - 4.1
+      - 1.5
+      - 6.8
+      - 0
+    quality: 2
+  - id: Woodpecker
+    nameZh: "\u5544\u6728\u9E1F"
+    biome: Desert Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Desert Vol.2/Prefabs/Woodpecker.prefab
+    prefab: {fileID: 3534550264560389130, guid: 45ce0a8e07b937044b6c7ee10f6ad0e0, type: 3}
+    albedo: {fileID: 2800000, guid: 834e2203b02e78844ae0c4ba24a8455d, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 4.1
+      - 1.9
+      - 3.4
+      - 6
+      - 0
+    quality: 3
+  - id: Bandicoot
+    nameZh: "\u888B\u72F8"
+    biome: Island Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Bandicoot.prefab
+    prefab: {fileID: 1677683802969393178, guid: 3e32eeb9d90578d4ab6d6ee4bfcb1090, type: 3}
+    albedo: {fileID: 2800000, guid: c8791a9d52335ee43b94316bb838df2a, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 2.6
+      - 2.2
+      - 6.8
+      - 0
+      - 0
+    quality: 1
+  - id: Dingo
+    nameZh: "\u6FB3\u6D32\u91CE\u72AC"
+    biome: Island Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Dingo.prefab
+    prefab: {fileID: 8743364552469995852, guid: aea55a474eb6e6e44b6ea4c35b392b26, type: 3}
+    albedo: {fileID: 2800000, guid: ddb6f26decdcf20499910b515e7a3885, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 4.5
+      - 4.9
+      - 6.8
+      - 0
+      - 0
+    quality: 4
+  - id: Echidna
+    nameZh: "\u9488\u9F39"
+    biome: Island Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Echidna.prefab
+    prefab: {fileID: 6612865012430380817, guid: 6b3da4262742cfa4f8ebfca660c5ee9a, type: 3}
+    albedo: {fileID: 2800000, guid: f400c17c0553e504a8de4d4894f4534c, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 2.2
+      - 2.6
+      - 6.4
+      - 0
+      - 0
+    quality: 1
+  - id: FlyingFox
+    nameZh: "\u72D0\u8760"
+    biome: Island Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/FlyingFox.prefab
+    prefab: {fileID: 7157323491872717562, guid: b300b19d298d3eb49acc1d0f979ab38d, type: 3}
+    albedo: {fileID: 2800000, guid: 84b6de24e83f70f4b936a2e5a38de211, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 3.8
+      - 1.9
+      - 1.9
+      - 6.8
+      - 0
+    quality: 3
+  - id: FrillNeckedLizard
+    nameZh: "\u4F1E\u8725"
+    biome: Island Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/FrillNeckedLizard.prefab
+    prefab: {fileID: 4199518780032962214, guid: 955abaf840bab924898eac0396b1f5a7, type: 3}
+    albedo: {fileID: 2800000, guid: 9d9661033204b6047a487c1b6cad4828, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 3.4
+      - 2.2
+      - 6
+      - 0
+      - 0
+    quality: 1
+  - id: Kakapo
+    nameZh: "\u9E2E\u9E66\u9E49"
+    biome: Island Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Kakapo.prefab
+    prefab: {fileID: 4502345964920572309, guid: 0452ade6de173a149a5edfabc25af37d, type: 3}
+    albedo: {fileID: 2800000, guid: 25e44182e2110f24f928b6286c34fe5e, type: 3}
+    attributes:
+      values:
+      - 5.6
+      - 3.4
+      - 1.5
+      - 5.6
+      - 1.1
+      - 0
+    quality: 2
+  - id: Kiwi
+    nameZh: "\u51E0\u7EF4\u9E1F"
+    biome: Island Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Kiwi.prefab
+    prefab: {fileID: 8054029015771856997, guid: ef14ea7af57730c46b835448dc242113, type: 3}
+    albedo: {fileID: 2800000, guid: d5e244c555ce38744810f0027a34171e, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 2.2
+      - 1.5
+      - 6.8
+      - 0
+      - 0
+    quality: 1
+  - id: Numbat
+    nameZh: "\u888B\u98DF\u8681\u517D"
+    biome: Island Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Numbat.prefab
+    prefab: {fileID: 4387987702875057487, guid: bf68d76502708b24c881b8649c226941, type: 3}
+    albedo: {fileID: 2800000, guid: 58af81ea5ac959047abec6e10521c8ba, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 3
+      - 1.1
+      - 6.4
+      - 0
+      - 0
+    quality: 1
+  - id: Quail
+    nameZh: "\u9E4C\u9E51"
+    biome: Island Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Island Vol.2/Prefabs/Quail.prefab
+    prefab: {fileID: 3891845717447291302, guid: 58e8435f3c637ae4cb6f8fb3e4b1a688, type: 3}
+    albedo: {fileID: 2800000, guid: 5b8b2428e4c73b642b40ec715bb54ba6, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 3.8
+      - 1.1
+      - 6
+      - 1.5
+      - 0
+    quality: 2
+  - id: Adder
+    nameZh: "\u8770\u86C7"
+    biome: Jungle Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Adder.prefab
+    prefab: {fileID: 7757712431205740863, guid: 415387df48eb5204ebeece9bc97a28ad, type: 3}
+    albedo: {fileID: 2800000, guid: 3420594cd0cf788498da0290a929bec1, type: 3}
+    attributes:
+      values:
+      - 2.2
+      - 4.5
+      - 3.4
+      - 5.6
+      - 0
+      - 0.4
+    quality: 1
+  - id: Chimp
+    nameZh: "\u9ED1\u7329\u7329"
+    biome: Jungle Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Chimp.prefab
+    prefab: {fileID: 8062154597161217740, guid: 717550b31524c29428baac275522eeee, type: 3}
+    albedo: {fileID: 2800000, guid: 2032dac701f319045b05884e8222756e, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 3.4
+      - 5.2
+      - 6.4
+      - 0
+      - 0
+    quality: 3
+  - id: Gaur
+    nameZh: "\u5370\u5EA6\u91CE\u725B"
+    biome: Jungle Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Gaur.prefab
+    prefab: {fileID: 5027998731558127903, guid: 590b1bd4fe389974aa6b167fb5531200, type: 3}
+    albedo: {fileID: 2800000, guid: 677fb6c8707e5cc429daae31d2e823ab, type: 3}
+    attributes:
+      values:
+      - 2.6
+      - 3
+      - 6.8
+      - 6.8
+      - 0
+      - 0
+    quality: 3
+  - id: Jaguar
+    nameZh: "\u7F8E\u6D32\u8C79"
+    biome: Jungle Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Jaguar.prefab
+    prefab: {fileID: 1044637623080890376, guid: 4ea0949b563ffce4e9734c1c3c6bf90b, type: 3}
+    albedo: {fileID: 2800000, guid: 5531ecba545cc03409c0e39c74519c79, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 6.4
+      - 6.4
+      - 6.4
+      - 0
+      - 2.2
+    quality: 5
+  - id: Leopard
+    nameZh: "\u82B1\u8C79"
+    biome: Jungle Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Leopard.prefab
+    prefab: {fileID: 8963908179512085359, guid: 0a7a5cecefca0514eb956392884898b3, type: 3}
+    albedo: {fileID: 2800000, guid: ffd070e07b53961439fc3d2df2eb6bfe, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 6.4
+      - 6
+      - 6.8
+      - 0
+      - 0.4
+    quality: 5
+  - id: Macaw
+    nameZh: "\u91D1\u521A\u9E66\u9E49"
+    biome: Jungle Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Macaw.prefab
+    prefab: {fileID: 6054090028479017595, guid: b99933a9cf170ab45b8ff00b71b1aa43, type: 3}
+    albedo: {fileID: 2800000, guid: 2bdaad3505b550d4cb705c9447c26342, type: 3}
+    attributes:
+      values:
+      - 4.9
+      - 6
+      - 2.2
+      - 3.8
+      - 6
+      - 0
+    quality: 5
+  - id: MonitorLizard
+    nameZh: "\u5DE8\u8725"
+    biome: Jungle Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/MonitorLizard.prefab
+    prefab: {fileID: 5183616444516408880, guid: 23b490bc5facb034484c5eaf8c4be3db, type: 3}
+    albedo: {fileID: 2800000, guid: 3d04cd4aafe1d8f4d93992a6cab6b8f5, type: 3}
+    attributes:
+      values:
+      - 2.6
+      - 3.4
+      - 4.1
+      - 6
+      - 0
+      - 3
+    quality: 3
+  - id: Mousedeer
+    nameZh: "\u9F37\u9E7F"
+    biome: Jungle Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/Mousedeer.prefab
+    prefab: {fileID: 3925443539790491232, guid: e2fb87946a759594397b6d7cea295da2, type: 3}
+    albedo: {fileID: 2800000, guid: 96d5adea73f125141954b1b2c8530f23, type: 3}
+    attributes:
+      values:
+      - 5.6
+      - 4.9
+      - 1.1
+      - 6.4
+      - 0
+      - 0
+    quality: 2
+  - id: OrangUtan
+    nameZh: "\u7EA2\u6BDB\u7329\u7329"
+    biome: Jungle Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Jungle Vol.2/Prefabs/OrangUtan.prefab
+    prefab: {fileID: 3627103091975747368, guid: ac7669a8113b8f340bff4b5731f85f71, type: 3}
+    albedo: {fileID: 2800000, guid: 1b85187423de25a41b2068ea603e423c, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 3.4
+      - 5.6
+      - 5.6
+      - 0
+      - 0
+    quality: 3
+  - id: Alligator
+    nameZh: "\u77ED\u543B\u9CC4"
+    biome: River Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Alligator.prefab
+    prefab: {fileID: 2055220131168869454, guid: f51306084a840634eae6bef5fabb8e87, type: 3}
+    albedo: {fileID: 2800000, guid: cc3982d5d4a11a8438ec628ee3fa525e, type: 3}
+    attributes:
+      values:
+      - 2.2
+      - 3.4
+      - 6
+      - 5.2
+      - 0
+      - 4.1
+    quality: 4
+  - id: Bass
+    nameZh: "\u9C88\u9C7C"
+    biome: River Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Bass.prefab
+    prefab: {fileID: 8276185530257574967, guid: 9ff3b4047691bba439780ac7d82ef0a6, type: 3}
+    albedo: {fileID: 2800000, guid: 63d206c739c7ffc4d8ab47a6fa2bd04c, type: 3}
+    attributes:
+      values:
+      - 3
+      - 3.4
+      - 2.2
+      - 0
+      - 0
+      - 5.6
+    quality: 1
+  - id: Capybara
+    nameZh: "\u6C34\u8C5A"
+    biome: River Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Capybara.prefab
+    prefab: {fileID: 5935915736740150426, guid: 0317f01d1d68fd94eb9002fc8502a9a5, type: 3}
+    albedo: {fileID: 2800000, guid: 1e4825dae279e5b4388c111f13880b17, type: 3}
+    attributes:
+      values:
+      - 6
+      - 2.6
+      - 3.8
+      - 5.6
+      - 0
+      - 3.8
+    quality: 4
+  - id: Catfish
+    nameZh: "\u9CB6\u9C7C"
+    biome: River Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Catfish.prefab
+    prefab: {fileID: 7601767088810128904, guid: 88485630c5206e446b7b0fab24c8adba, type: 3}
+    albedo: {fileID: 2800000, guid: e989d37c5a664394ebea1b6ef6e8e073, type: 3}
+    attributes:
+      values:
+      - 2.6
+      - 3
+      - 2.6
+      - 0
+      - 0
+      - 5.6
+    quality: 1
+  - id: Mudskipper
+    nameZh: "\u5F39\u6D82\u9C7C"
+    biome: River Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Mudskipper.prefab
+    prefab: {fileID: 6354964954868078782, guid: 695af264b5c597f44982fbae3a066894, type: 3}
+    albedo: {fileID: 2800000, guid: 92b90a5ef1e42ec45afe8dbc2f46d9d7, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 2.2
+      - 1.1
+      - 4.9
+      - 0
+      - 4.1
+    quality: 1
+  - id: Otter
+    nameZh: "\u6C34\u736D"
+    biome: River Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Otter.prefab
+    prefab: {fileID: 6354632892894272672, guid: 6fd25a8d3adc1364398e9e47a20c8ec4, type: 3}
+    albedo: {fileID: 2800000, guid: 909049e5b12e4c74395bacb7c98c2043, type: 3}
+    attributes:
+      values:
+      - 6.4
+      - 4.9
+      - 3
+      - 3
+      - 0
+      - 5.6
+    quality: 5
+  - id: Piranha
+    nameZh: "\u98DF\u4EBA\u9C7C"
+    biome: River Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Piranha.prefab
+    prefab: {fileID: 2013891318016089488, guid: 4db18ef25dc37d845a0d239f8830c269, type: 3}
+    albedo: {fileID: 2800000, guid: 785f67cdcf163b24392258c13dbd2382, type: 3}
+    attributes:
+      values:
+      - 1.9
+      - 3.4
+      - 3.4
+      - 0
+      - 0
+      - 6
+    quality: 1
+  - id: RiverDolphin
+    nameZh: "\u4E9A\u6CB3\u8C5A"
+    biome: River Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/RiverDolphin.prefab
+    prefab: {fileID: 778666059761430198, guid: 48f40b88d55a54549b191ae3b620f745, type: 3}
+    albedo: {fileID: 2800000, guid: e6f417081f88fcd4d8a59382c3fac7dd, type: 3}
+    attributes:
+      values:
+      - 5.6
+      - 5.6
+      - 4.5
+      - 0
+      - 0
+      - 6.4
+    quality: 5
+  - id: Shoebill
+    nameZh: "\u9CB8\u5934\u9E73"
+    biome: River Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/River Vol.2/Prefabs/Shoebill.prefab
+    prefab: {fileID: 4231546852238219610, guid: 75e21ac8cb19d974190ca5f59c2b26fc, type: 3}
+    albedo: {fileID: 2800000, guid: 0369b832f71e40741817f1145825c243, type: 3}
+    attributes:
+      values:
+      - 3
+      - 4.9
+      - 3
+      - 3.4
+      - 5.6
+      - 3
+    quality: 5
+  - id: Jellyfish
+    nameZh: "\u6C34\u6BCD"
+    biome: Sea Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Jellyfish.prefab
+    prefab: {fileID: 6899038157041517645, guid: b164d0cda155a2146920cb15a85c9dd0, type: 3}
+    albedo: {fileID: 2800000, guid: 10962bd119a206843a1247ceaa79b124, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 6
+      - 0.8
+      - 0
+      - 0
+      - 6.8
+    quality: 2
+  - id: Octopus
+    nameZh: "\u7AE0\u9C7C"
+    biome: Sea Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Octopus.prefab
+    prefab: {fileID: 2481161588508412678, guid: efd9de40d51edbd4ea5ad9a953dd8346, type: 3}
+    albedo: {fileID: 2800000, guid: 6e2b4f2470f941f40b3231af8234a76f, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 5.2
+      - 3.4
+      - 0
+      - 0
+      - 6.8
+    quality: 3
+  - id: Prawn
+    nameZh: "\u5927\u867E"
+    biome: Sea Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Prawn.prefab
+    prefab: {fileID: 3126527328466157476, guid: c725e1bb2bdb90b40a51e20760ac10c2, type: 3}
+    albedo: {fileID: 2800000, guid: 764224904e873b440a4f5e8145d3d0c6, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 2.6
+      - 1.1
+      - 0
+      - 0
+      - 6.8
+    quality: 1
+  - id: Salmon
+    nameZh: "\u4E09\u6587\u9C7C"
+    biome: Sea Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Salmon.prefab
+    prefab: {fileID: 3087512777807067812, guid: 70342082142735140805ee0e4391517a, type: 3}
+    albedo: {fileID: 2800000, guid: 133d7e41b7460b84db5edd3195da5950, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 5.2
+      - 3.4
+      - 0
+      - 0
+      - 6.4
+    quality: 3
+  - id: Sardine
+    nameZh: "\u6C99\u4E01\u9C7C"
+    biome: Sea Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Sardine.prefab
+    prefab: {fileID: 7276514650609225534, guid: 1c5370f59c4164b4f801626612e2fd33, type: 3}
+    albedo: {fileID: 2800000, guid: 6295ca7c2a62948438ae294f36126e6d, type: 3}
+    attributes:
+      values:
+      - 3.8
+      - 4.1
+      - 0.8
+      - 0
+      - 0
+      - 6.8
+    quality: 1
+  - id: Seagull
+    nameZh: "\u6D77\u9E25"
+    biome: Sea Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Seagull.prefab
+    prefab: {fileID: 6454991920639792602, guid: c263428ded2c80b44aa0c098c12abdca, type: 3}
+    albedo: {fileID: 2800000, guid: 5661443c7da60d34bbf310e679590883, type: 3}
+    attributes:
+      values:
+      - 4.1
+      - 4.9
+      - 1.9
+      - 2.2
+      - 6
+      - 4.5
+    quality: 5
+  - id: Tuna
+    nameZh: "\u91D1\u67AA\u9C7C"
+    biome: Sea Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Tuna.prefab
+    prefab: {fileID: 5668722800751666264, guid: 05ca9db9b34d7354486dd17dc2645af1, type: 3}
+    albedo: {fileID: 2800000, guid: 1ec6c31040b14e84bacfb241d46b2917, type: 3}
+    attributes:
+      values:
+      - 3
+      - 5.6
+      - 4.5
+      - 0
+      - 0
+      - 6.8
+    quality: 3
+  - id: Turtle
+    nameZh: "\u6D77\u9F9F"
+    biome: Sea Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Turtle.prefab
+    prefab: {fileID: 9210296724040845208, guid: 325ee7f0ab5c90149b918df6d9d40acc, type: 3}
+    albedo: {fileID: 2800000, guid: ee05d88d8ef0b7144bc1405161c2d731, type: 3}
+    attributes:
+      values:
+      - 5.2
+      - 4.5
+      - 3
+      - 2.2
+      - 0
+      - 6.4
+    quality: 4
+  - id: Whale
+    nameZh: "\u9CB8"
+    biome: Sea Vol.2
+    prefabPath: Assets/Quirky Series/Ultimate Pack Vol.1/Mega Pack Vol.4/Sea Vol.2/Prefabs/Whale.prefab
+    prefab: {fileID: 4101128784993182608, guid: 72a0859bb50cee4469d32186b791fa32, type: 3}
+    albedo: {fileID: 2800000, guid: 42038a103f7443442bf45fa44ac2b8d5, type: 3}
+    attributes:
+      values:
+      - 4.5
+      - 6
+      - 6.8
+      - 0
+      - 0
+      - 6.8
+    quality: 5

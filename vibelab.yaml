@@ -1,0 +1,55 @@
+# PICO Vibe Lab release configuration
+# Documentation: pico-release-cli-cn add / commit / push
+
+app:
+  id: "7719840077056212992"
+  name: "动物魔药"
+  slogan: "调配魔药满足客人口味，看他们变身动物伙伴"
+  description: |
+    【PICO Space Program 参赛作品】
+
+    在魔药工坊里，你是一名魔药师：把草药放进研磨钵研磨，把材料投进坩埚，调配出六维属性（可爱、优雅、力量、陆地、天空、海洋）各异的魔药。
+
+    - 客人会提出明确的需求，例如「可爱 2 以上 / 优雅 2 以上」，你需要让药水的对应属性达标；
+    - 达成要求后，客人会变成对应属性的动物，在身边停留 30 秒；没达成，动物会直接走掉；
+    - 收集到的动物会解锁图鉴，满意度还会计入统计并发放奖励；
+    - 种植园里可以种草药，等它成熟再收获，形成「种草药 → 做魔药 → 招待客人」的循环。
+
+    支持手势交互：捏住魔药甩向客人、左手抬起打开背包。
+  tags:
+    - vibelab_server_vibe_app_tag_casual_puzzle
+  category: game
+  icon: assets/icon.jpg
+  landscape: assets/landscape.png
+  detail_images:
+    - assets/detail-1.png
+    - assets/detail-2.png
+    - assets/detail-3.png
+    - assets/detail-4.png
+    - assets/detail-5.png
+  videos:
+    - file: assets/demo.mp4
+      cover: assets/demo-cover.png
+
+version:
+  name: "1.0.0"
+  notes: |
+    首个版本：
+    - 新增魔药工坊、售卖商店、种植园三个场景的完整循环
+    - 30 条客人需求表：达成要求动物停留 30 秒，未达成走掉
+    - 六维属性雷达图与魔药生成 3D 烟雾效果
+    - 图鉴、背包、红点提示与奖励弹窗
+    - 支持手势交互与自动站位对齐
+  contact_email: ""
+  review_notes: ""
+
+build:
+  repo_url: "https://github.com/xh0518/animal-potion"
+  repo_visibility: public
+  tech_stack: "Tuanjie"
+  ai_tool: "DeepSeek Harness"
+  ai_model: "deepseek-flash"
+  features:
+    - controller_support
+    - mixed_reality_capture
+  teammates: []

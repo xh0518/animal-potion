@@ -1,0 +1,71 @@
+{
+  "SM_Mushroom_01": {
+    "tris": 952,
+    "verts": 482,
+    "uv": 1,
+    "dimensions_m": [
+      0.316,
+      0.316,
+      0.254
+    ],
+    "materials": [
+      "M_Stem_Cream",
+      "M_Gills",
+      "M_Cap_Red"
+    ]
+  },
+  "SM_Bottle_01": {
+    "tris": 728,
+    "verts": 368,
+    "uv": 1,
+    "dimensions_m": [
+      0.12,
+      0.12,
+      0.234
+    ],
+    "materials": [
+      "M_BottleGlass",
+      "M_Cork"
+    ]
+  },
+  "SM_Mortar_01": {
+    "tris": 672,
+    "verts": 338,
+    "uv": 1,
+    "dimensions_m": [
+      0.244,
+      0.244,
+      0.112
+    ],
+    "materials": [
+      "M_Stone_Bowl"
+    ]
+  },
+  "SM_Pestle_01": {
+    "tris": 392,
+    "verts": 198,
+    "uv": 1,
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.144
+    ],
+    "materials": [
+      "M_Stone_Pestle"
+    ]
+  },
+  "SM_Herb_01": {
+    "tris": 1248,
+    "verts": 634,
+    "uv": 1,
+    "dimensions_m": [
+      0.1275,
+      0.0746,
+      0.215
+    ],
+    "materials": [
+      "M_Herb_Stem",
+      "M_Herb_Leaf"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "potion-definitions/v1",
+  "note": "魔药定义表。attributes 为成品六维（0–9）；任意一瓶药水会匹配到最接近的一行，用来决定名字/图标。改完运行菜单 PotionShop/刷新道具表格。",
+  "potions": [
+    {
+      "id": "P_void",
+      "nameZh": "空白药水",
+      "tier": "普通",
+      "color": "#C9C6BF",
+      "attributes": { "cute": 0, "elegant": 0, "power": 0, "land": 0, "sky": 0, "ocean": 0 }
+    },
+    {
+      "id": "P_cute",
+      "nameZh": "可爱药水",
+      "tier": "普通",
+      "color": "#F39AC2",
+      "attributes": { "cute": 6, "elegant": 1, "power": 1, "land": 2, "sky": 1, "ocean": 1 }
+    },
+    {
+      "id": "P_elegant",
+      "nameZh": "优雅药水",
+      "tier": "普通",
+      "color": "#B48CD9",
+      "attributes": { "cute": 1, "elegant": 6, "power": 1, "land": 1, "sky": 2, "ocean": 2 }
+    },
+    {
+      "id": "P_power",
+      "nameZh": "力量药水",
+      "tier": "普通",
+      "color": "#E06C4F",
+      "attributes": { "cute": 1, "elegant": 1, "power": 6, "land": 3, "sky": 1, "ocean": 1 }
+    },
+    {
+      "id": "P_land",
+      "nameZh": "陆地药水",
+      "tier": "普通",
+      "color": "#7FB069",
+      "attributes": { "cute": 1, "elegant": 1, "power": 2, "land": 6, "sky": 1, "ocean": 1 }
+    },
+    {
+      "id": "P_sky",
+      "nameZh": "天空药水",
+      "tier": "普通",
+      "color": "#7FB8E6",
+      "attributes": { "cute": 1, "elegant": 2, "power": 1, "land": 1, "sky": 6, "ocean": 2 }
+    },
+    {
+      "id": "P_ocean",
+      "nameZh": "海洋药水",
+      "tier": "普通",
+      "color": "#4FB3B3",
+      "attributes": { "cute": 1, "elegant": 1, "power": 1, "land": 1, "sky": 2, "ocean": 6 }
+    },
+    {
+      "id": "P_all9",
+      "nameZh": "满配药水",
+      "tier": "传说",
+      "color": "#F2C94C",
+      "attributes": { "cute": 9, "elegant": 9, "power": 9, "land": 9, "sky": 9, "ocean": 9 }
+    }
+  ]
+}
