@@ -41,7 +41,12 @@ version:
     - 图鉴、背包、红点提示与奖励弹窗
     - 支持手势交互与自动站位对齐
   contact_email: ""
-  review_notes: ""
+  review_notes: |
+    本作品使用团结引擎（Tuanjie）2022.3.62t19 构建。VibeLab 云端打包器暂不支持该引擎版本，因此技术栈选择自定义的 Tuanjie（Other），只走人工审核、不进行云端重新构建。
+    
+    安装包：https://github.com/xh0518/animal-potion/releases/tag/v1.0.0 → AnimalPotion-1.0.0.apk（约 490 MB，android:versionName=1.0.0，包名 com.tuanjie.transmigrationbureau，arm64-v8a，minSdk 29 / target 34）。
+    源码仓库：https://github.com/xh0518/animal-potion （README 中有本地构建步骤与操作说明）。
+    APK Manifest 声明的能力：controller=1、MRCsupport=1（build.features：controller_support、mixed_reality_capture）。
 
 build:
   repo_url: "https://github.com/xh0518/animal-potion"
