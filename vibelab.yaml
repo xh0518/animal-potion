@@ -4,18 +4,18 @@
 app:
   id: "7719840077056212992"
   name: "动物魔药"
-  slogan: "调配魔药满足客人口味，看他们变身动物伙伴"
+  slogan: "给想转生成动物的客人调制属于他的专属魔药"
   description: |
     【PICO Space Program 参赛作品】
 
-    在魔药工坊里，你是一名魔药师：把草药放进研磨钵研磨，把材料投进坩埚，调配出六维属性（可爱、优雅、力量、陆地、天空、海洋）各异的魔药。
+    你是一名转生管理员，负责把想转生成动物的客人变成他们喜欢的动物，当然如果你变的他们不喜欢也不会有任何惩罚哦~
 
-    - 客人会提出明确的需求，例如「可爱 2 以上 / 优雅 2 以上」，你需要让药水的对应属性达标；
-    - 达成要求后，客人会变成对应属性的动物，在身边停留 30 秒；没达成，动物会直接走掉；
-    - 收集到的动物会解锁图鉴，满意度还会计入统计并发放奖励；
-    - 种植园里可以种草药，等它成熟再收获，形成「种草药 → 做魔药 → 招待客人」的循环。
+    - 客人会提出明确的需求，尽力达标吧；
+    - 达成要求后，客人会变开心的在你身边呆一会；
+    - 收集到的动物会解锁图鉴，努力收集所有图鉴；
+    - 你的神奇种植园里可以随机种出草药，等它成熟再收获，拿去做魔药吧。
 
-    支持手势交互：捏住魔药甩向客人、左手抬起打开背包。
+    支持手势交互：一定要记住左手面对自己握拳可以打开/关闭背包
   tags:
     - vibelab_server_vibe_app_tag_casual_puzzle
   category: game
@@ -23,7 +23,6 @@ app:
   landscape: assets/landscape.png
   detail_images:
     - assets/detail-1.png
-    - assets/detail-2.png
     - assets/detail-3.png
     - assets/detail-4.png
     - assets/detail-5.png
@@ -35,15 +34,15 @@ version:
   name: "1.0.0"
   notes: |
     首个版本：
-    - 新增魔药工坊、售卖商店、种植园三个场景的完整循环
-    - 30 条客人需求表：达成要求动物停留 30 秒，未达成走掉
-    - 六维属性雷达图与魔药生成 3D 烟雾效果
-    - 图鉴、背包、红点提示与奖励弹窗
-    - 支持手势交互与自动站位对齐
-  contact_email: ""
+    - 3个场景切换
+    - 20种植物
+    - 180种动物
+    - 6维属性对应
+    - 支持手势交互
+  contact_email: "1146528711@qq.com"
   review_notes: |
     本作品使用团结引擎（Tuanjie）2022.3.62t19 构建。VibeLab 云端打包器暂不支持该引擎版本，因此技术栈选择自定义的 Tuanjie（Other），只走人工审核、不进行云端重新构建。
-    
+
     安装包：https://github.com/xh0518/animal-potion/releases/tag/v1.0.0 → AnimalPotion-1.0.0.apk（约 490 MB，android:versionName=1.0.0，包名 com.tuanjie.transmigrationbureau，arm64-v8a，minSdk 29 / target 34）。
     源码仓库：https://github.com/xh0518/animal-potion （README 中有本地构建步骤与操作说明）。
     APK Manifest 声明的能力：controller=1、MRCsupport=1（build.features：controller_support、mixed_reality_capture）。
